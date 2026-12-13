@@ -4,12 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>弄一下工作室 · 課程資源庫 2026 · Course Catalog</title>
+<meta name="description" content="3 小時講座到 140 小時職訓，橫跨八大授課方向、34 門客製化課程（2–140 小時）。弄一下工作室（白辰幃）企業內訓、機構課程、課程設計與平面設計服務型錄。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="弄一下工作室 Mr. Pai Studio">
+<meta property="og:title" content="弄一下工作室 · 課程資源庫 2026 · Course Catalog">
+<meta property="og:description" content="橫跨八大授課方向、34 門客製化課程（2–140 小時），可按時數、客群、情境自由重組。">
+<meta property="og:url" content="https://skypai0326.github.io/course-catalog-2026/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@300;400;500;600&family=Noto+Serif+TC:wght@300;400;500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    /* ============ 主题色:🌊 靛蓝瓷 ============ */
+    /* ============ 主題色: 🌊 靛藍瓷 ============ */
     --ink:#0a1f3d;
     --ink-rgb:10,31,61;
     --paper:#f1f3f5;
@@ -17,7 +24,7 @@
     --paper-tint:#e4e8ec;
     --ink-tint:#152a4a;
 
-    /* ============ 字体(跨主题固定) ============ */
+    /* ============ 字體(跨主題固定) ============ */
     --mono:"IBM Plex Mono",ui-monospace,monospace;
     --serif-en:"Playfair Display","Source Serif 4",Georgia,serif;
     --serif-body-en:"Source Serif 4",Georgia,serif;
@@ -34,7 +41,7 @@
   body.light-bg canvas#bg-dark{opacity:0}
 
   #deck{position:fixed;inset:0;width:10000vw;height:100vh;display:flex;flex-wrap:nowrap;transition:transform .9s cubic-bezier(.77,0,.175,1);z-index:10;will-change:transform}
-  .slide{width:100vw;height:100vh;flex:0 0 100vw;position:relative;padding:6vh 6vw 10vh 6vw;display:flex;flex-direction:column;overflow:hidden}
+  .slide{width:100vw;height:100vh;flex:0 0 100vw;position:relative;padding:5.2vh 6vw 9vh 6vw;display:flex;flex-direction:column;overflow:hidden}
   .slide.light{color:var(--ink);background:var(--paper)}
   .slide.dark{color:var(--paper);background:var(--ink)}
 
@@ -47,187 +54,170 @@
   .slide.hero.light::after{background:linear-gradient(180deg,rgba(var(--paper-rgb),.28) 0%,rgba(var(--paper-rgb),0) 14%,rgba(var(--paper-rgb),0) 86%,rgba(var(--paper-rgb),.28) 100%)}
   .slide.hero.dark::after{background:linear-gradient(180deg,rgba(var(--ink-rgb),.32) 0%,rgba(var(--ink-rgb),0) 14%,rgba(var(--ink-rgb),0) 86%,rgba(var(--ink-rgb),.32) 100%)}
 
-  .chrome{display:flex;justify-content:space-between;align-items:flex-start;font-family:var(--mono);font-size:max(11px,.78vw);letter-spacing:.2em;text-transform:uppercase;opacity:.62}
+  .chrome{display:flex;justify-content:space-between;align-items:flex-start;font-family:var(--mono);font-size:max(11px,.76vw);letter-spacing:.2em;text-transform:uppercase;opacity:.62;flex:0 0 auto}
   .chrome .left,.chrome .right{display:flex;gap:2.4em;align-items:center}
-  .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:max(11px,.78vw);letter-spacing:.18em;text-transform:uppercase;opacity:.5}
+  .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:max(11px,.76vw);letter-spacing:.18em;text-transform:uppercase;opacity:.5;flex:0 0 auto;padding-top:1vh}
 
-  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.6;margin-bottom:2.6vh}
-  .lead{font-family:var(--serif-zh);font-weight:400;font-size:clamp(16px,1.75vw,28px);line-height:1.55;opacity:.86}
-  .meta-row{display:flex;gap:1.2em;align-items:baseline;flex-wrap:wrap;font-family:var(--mono);font-size:max(12px,.92vw);letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+  .kicker{font-family:var(--mono);font-size:max(11px,.74vw);letter-spacing:.28em;text-transform:uppercase;opacity:.6;margin-bottom:1.6vh}
+  .lead{font-family:var(--serif-zh);font-weight:400;font-size:clamp(15px,1.55vw,25px);line-height:1.5;opacity:.86}
+  .meta-row{display:flex;gap:.5em 1.1em;align-items:baseline;flex-wrap:wrap;font-family:var(--mono);font-size:max(11.5px,.86vw);letter-spacing:.14em;text-transform:uppercase;opacity:.72}
+  .meta-row a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.08em;transition:opacity .2s}
+  .meta-row a:hover{opacity:1}
 
-  .h-hero{font-family:var(--serif-zh);font-weight:900;font-size:clamp(54px,10vw,160px);line-height:.96;letter-spacing:-.02em}
-  .h-xl{font-family:var(--serif-zh);font-weight:700;font-size:clamp(36px,6.2vw,100px);line-height:1.08;letter-spacing:-.01em}
-  .h-sub{font-family:var(--serif-zh);font-weight:500;font-size:clamp(22px,3.1vw,50px);line-height:1.25;opacity:.7}
-  .h-md{font-family:var(--serif-zh);font-weight:600;font-size:clamp(19px,2.3vw,36px);line-height:1.3}
+  .h-hero{font-family:var(--serif-zh);font-weight:900;font-size:clamp(50px,9.2vw,148px);line-height:.96;letter-spacing:-.02em}
+  .h-xl{font-family:var(--serif-zh);font-weight:700;font-size:clamp(32px,5.2vw,88px);line-height:1.08;letter-spacing:-.01em}
+  .h-sub{font-family:var(--serif-zh);font-weight:500;font-size:clamp(20px,2.8vw,46px);line-height:1.25;opacity:.7}
+  .h-md{font-family:var(--serif-zh);font-weight:600;font-size:clamp(18px,2.1vw,34px);line-height:1.3}
 
   /* ---- frame ---- */
-  .frame{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden}
-  .frame.grid-2-7-5,.frame.grid-2-6-6,.frame.grid-2-8-4,.frame.grid-3-3,.frame.grid-6{display:grid}
-  .grid-2-7-5{display:grid;grid-template-columns:7fr 5fr;gap:3vw 4vh;align-items:start}
-  .grid-2-6-6{display:grid;grid-template-columns:1fr 1fr;gap:3vw 4vh;align-items:start}
-  .grid-2-8-4{display:grid;grid-template-columns:8fr 4fr;gap:3vw 4vh;align-items:start}
-  .grid-3-3{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(0,1fr);gap:2.4vh 2vw}
-  .grid-6{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:4vw 6vw;flex:1;align-content:center;padding:2vh 0}
-  .grid-4{display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:4vh 6vw;flex:1;align-content:center}
-  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;flex:1;align-content:center}
-
-  /* ---- stat-card ---- */
-  .stat-card{display:flex;flex-direction:column;gap:.8vh;align-items:flex-start;padding-top:1.6vh;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3)}
-  .stat-card .stat-label{font-family:var(--mono);font-size:max(10px,.78vw);letter-spacing:.24em;text-transform:uppercase;opacity:.55}
-  .stat-card .stat-nb{font-family:var(--serif-en);font-weight:800;font-size:clamp(40px,5.8vw,92px);line-height:.9;letter-spacing:-.03em;font-feature-settings:"tnum";margin-top:.4vh}
-  .stat-card .stat-nb .stat-unit{font-family:var(--serif-zh);font-weight:500;font-size:.38em;letter-spacing:0;opacity:.72;margin-left:.14em}
-  .stat-card .stat-note{font-family:var(--sans-zh);font-weight:400;font-size:max(13px,1.05vw);line-height:1.5;opacity:.72;margin-top:.6vh}
-  .grid-4 .stat-card .stat-nb{font-size:clamp(36px,5vw,80px)}
-  .grid-3 .stat-card .stat-nb{font-size:clamp(44px,6.8vw,108px)}
+  .frame{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden;padding-top:2vh}
+  .frame.cover-frame{display:grid;gap:3.2vh;align-content:center;padding-top:0}
+  .frame.quote-frame{display:grid;gap:4.5vh;align-content:center;padding-top:0}
+  .slide-head{display:flex;flex-direction:column;gap:.9vh;margin-bottom:2vh;flex:0 0 auto}
+  .slide-head .kicker{margin-bottom:.2vh}
+  .slide-head .lead{max-width:min(920px,94vw)}
+  .dir-tags{font-family:var(--mono);font-size:max(10.5px,.78vw);letter-spacing:.12em;opacity:.68;line-height:1.5}
 
   /* ---- pipeline ---- */
-  .pipeline-section{margin-top:4.4vh;padding-top:2.8vh;border-top:1px dashed rgba(127,127,127,.32)}
-  .pipeline-section:first-of-type{border-top:0;padding-top:0;margin-top:3vh}
-  .pipeline-label{font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.24em;text-transform:uppercase;opacity:.62;margin-bottom:2.2vh}
-  .pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2vw}
+  .pipeline-section{margin-top:2.8vh;padding-top:2vh;border-top:1px dashed rgba(127,127,127,.32);flex:0 0 auto}
+  .pipeline-label{font-family:var(--mono);font-size:max(10.5px,.8vw);letter-spacing:.22em;text-transform:uppercase;opacity:.62;margin-bottom:1.6vh}
+  .pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vw}
   .pipeline[data-cols="3"]{grid-template-columns:repeat(3,1fr)}
   .pipeline[data-cols="4"]{grid-template-columns:repeat(4,1fr)}
-  .pipeline[data-cols="6"]{grid-template-columns:repeat(6,1fr)}
-  .step{display:flex;flex-direction:column;gap:.8vh;padding-top:1.4vh;border-top:1px solid currentColor;border-color:rgba(127,127,127,.35)}
-  .step-nb{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:clamp(11px,1.15vw,18px);opacity:.45}
-  .step-title{font-family:var(--sans-zh);font-weight:700;font-size:clamp(15px,1.55vw,24px);letter-spacing:.01em;line-height:1.2}
-  .step-desc{font-family:var(--sans-zh);font-weight:400;font-size:max(12px,.95vw);line-height:1.45;opacity:.72}
+  .step{display:flex;flex-direction:column;gap:.6vh;padding-top:1.2vh;border-top:1px solid rgba(127,127,127,.35)}
+  .step-nb{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:clamp(11px,1.05vw,16px);opacity:.48}
+  .step-title{font-family:var(--sans-zh);font-weight:700;font-size:clamp(15px,1.4vw,22px);letter-spacing:.01em;line-height:1.25}
+  .step-desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(12px,.9vw,15px);line-height:1.48;opacity:.76}
 
-  /* ---- pillar ---- */
-  .pillar{display:flex;flex-direction:column;gap:1.4vh}
-  .pillar .t{font-family:var(--serif-zh);font-weight:700;font-size:clamp(18px,2vw,32px);line-height:1.2}
-  .pillar .d{font-family:var(--sans-zh);font-weight:400;font-size:max(13px,1.05vw);opacity:.78;line-height:1.65}
-  .pillar ul{margin-top:.4vh;padding-left:1.1em;display:flex;flex-direction:column;gap:.8vh;font-family:var(--sans-zh);font-size:max(13px,1vw);line-height:1.55;opacity:.82}
+  /* ---- map-grid (Page 2: 八大方向可點擊目錄) ---- */
+  .map-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3vh 3.2vw;max-width:min(1180px,96vw);width:100%;margin-top:.4vh}
+  .map-item{display:flex;flex-direction:column;gap:.45vh;padding:1.25vh 1.2vw;border:1px solid rgba(127,127,127,.26);border-top:2px solid rgba(127,127,127,.45);border-radius:4px;background:rgba(var(--ink-rgb),.03);cursor:pointer;text-align:left;color:inherit;font:inherit;transition:border-color .2s,background .2s,transform .2s}
+  .map-item:hover,.map-item:focus-visible{border-color:rgba(var(--ink-rgb),.75);background:rgba(var(--ink-rgb),.07);transform:translateY(-1px);outline:none}
+  .map-item-top{display:flex;justify-content:space-between;align-items:baseline;gap:1vw}
+  .map-item .tag{font-family:var(--mono);font-size:max(9.5px,.72vw);letter-spacing:.18em;text-transform:uppercase;opacity:.58}
+  .map-item .hrs{font-family:var(--mono);font-size:max(9.5px,.72vw);letter-spacing:.1em;opacity:.62;white-space:nowrap}
+  .map-item .name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(16px,1.45vw,23px);line-height:1.25}
+  .map-item .desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11.5px,.88vw,14.5px);opacity:.78;line-height:1.45}
 
-  /* ---- callout ---- */
-  .callout{padding:3vh 2.4vw;border-left:3px solid currentColor;font-family:var(--serif-zh);font-size:max(15px,1.2vw);line-height:1.55;opacity:.92}
-  .slide.light .callout{background:rgba(var(--ink-rgb),.05)}
-  .slide.dark .callout{background:rgba(var(--paper-rgb),.06)}
-  .callout-src{display:block;margin-top:1.6vh;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+  /* ---- course-line / course-card grids ---- */
+  .course-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2vh 3vw;max-width:min(1180px,96vw);width:100%}
+  .course-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8vh 1.8vw;max-width:min(1260px,96vw);width:100%}
+  .course-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vh 1.2vw;max-width:min(1300px,96vw);width:100%}
+  .course-card{display:flex;flex-direction:column;gap:.55vh;padding:1.6vh 1.25vw;border:1px solid rgba(127,127,127,.3);border-radius:5px;min-width:0}
+  .slide.light .course-card{background:rgba(var(--ink-rgb),.035)}
+  .slide.dark .course-card{background:rgba(var(--paper-rgb),.045)}
+  .course-card .c-top{display:flex;justify-content:space-between;align-items:baseline;gap:.8vw;flex-wrap:wrap}
+  .course-card .c-hrs{font-family:var(--mono);font-size:max(9.5px,.7vw);letter-spacing:.14em;text-transform:uppercase;opacity:.62}
+  .course-card .c-aud{font-family:var(--mono);font-size:max(9.5px,.68vw);letter-spacing:.06em;opacity:.55}
+  .course-card .c-name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(15px,1.38vw,22px);line-height:1.28}
+  .course-card .c-desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11.5px,.88vw,15px);line-height:1.52;opacity:.82;margin-top:.2vh}
 
-  /* ---- partner-card / course-line（共用樣式：列表式條目）---- */
-  .partner-card,.course-line{display:flex;flex-direction:column;gap:.6vh;padding:1.8vh 0;border-top:1px solid currentColor;border-color:rgba(127,127,127,.32)}
-  .partner-card .name,.course-line .name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(17px,1.85vw,28px);line-height:1.3}
-  .partner-card .program,.course-line .desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(13px,1.05vw,17px);opacity:.78;line-height:1.6}
-  .partner-card .tag,.course-line .tag{font-family:var(--mono);font-size:max(10px,.78vw);letter-spacing:.22em;text-transform:uppercase;opacity:.55;margin-bottom:.4vh}
-  /* level-table：程度定位頁專用 */
-  .level-table{display:flex;flex-direction:column;width:100%;max-width:min(1200px,96vw)}
-  .level-row{display:grid;grid-template-columns:1.3fr 2.4fr 3.2fr;gap:0 2.4vw;padding:1.8vh 0;border-top:1px solid currentColor;border-color:rgba(127,127,127,.3);align-items:start}
-  .level-row:last-child{border-bottom:1px solid currentColor;border-color:rgba(127,127,127,.3)}
-  .level-row.level-head{padding:1vh 0;font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.22em;text-transform:uppercase;opacity:.55;border-top:0;border-bottom:1px solid currentColor;border-color:rgba(127,127,127,.45)}
-  .level-name{display:flex;flex-direction:column;gap:.3vh}
-  .level-zh{font-family:var(--serif-zh);font-weight:700;font-size:clamp(20px,2vw,32px);line-height:1.2}
-  .level-en{font-family:var(--mono);font-size:max(10px,.75vw);letter-spacing:.22em;text-transform:uppercase;opacity:.55}
-  .level-audience{font-family:var(--sans-zh);font-weight:400;font-size:clamp(13px,1.05vw,17px);line-height:1.55;opacity:.85}
-  .level-courses{display:flex;flex-direction:column;gap:.3vh;font-family:var(--serif-zh);font-weight:600;font-size:clamp(13px,1.1vw,18px);line-height:1.45}
-  .level-courses>div{position:relative;padding-left:.9em}
-  .level-courses>div::before{content:'·';position:absolute;left:.1em;opacity:.5;font-weight:700}
-  @media (max-width:900px){
-    .level-row{grid-template-columns:1fr;gap:.4vh;padding:1vh 0}
-    .level-row.level-head{display:none}
-    .level-name{flex-direction:row;gap:1em;align-items:baseline;margin-bottom:.2vh}
-    .level-courses{margin-top:.2vh}
-    .level-zh{font-size:4.4vw}
-    .level-audience{font-size:max(12px,2.8vw);line-height:1.4}
-    .level-courses{font-size:max(11px,2.6vw);line-height:1.35}
-  }
-  /* 桌機略收緊以避免 4 列被吃 */
-  @media (min-width:901px){
-    .level-row{padding:1.2vh 0}
-    .level-zh{font-size:clamp(18px,1.8vw,28px)}
-    .level-audience{font-size:clamp(13px,1vw,16px);line-height:1.5}
-    .level-courses{font-size:clamp(13px,1vw,16px);line-height:1.4}
-  }
-  /* 手機橫向：level-table 收緊 + max-width:900 規則被覆蓋 */
-  @media (max-height:900px) and (orientation:landscape){
-    .level-row{grid-template-columns:1.1fr 2.2fr 2.8fr !important;padding:.4vh 0 !important;gap:0 1.6vw !important}
-    .level-row.level-head{display:none}
-    .level-name{flex-direction:column !important;gap:.1vh !important;margin-bottom:0 !important}
-    .level-zh{font-size:max(13px,2.2vh) !important;line-height:1.1}
-    .level-en{font-size:max(8px,1.3vh);letter-spacing:.16em}
-    .level-audience{font-size:max(10px,1.6vh) !important;line-height:1.3}
-    .level-courses{font-size:max(10px,1.6vh) !important;line-height:1.25;gap:0 !important;margin-top:0 !important}
-    .level-courses>div{padding-left:.7em}
-  }
+  .course-grid-4 .course-card{padding:1.3vh 1vw}
+  .course-grid-4 .course-card .c-name{font-size:clamp(14px,1.22vw,19px)}
+  .course-grid-4 .course-card .c-desc{font-size:clamp(11px,.8vw,13.5px);line-height:1.45}
+
+  .course-line{display:flex;flex-direction:column;gap:.6vh;padding:1.8vh 0;border-top:1px solid rgba(127,127,127,.32)}
+  .course-line .name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(17px,1.75vw,27px);line-height:1.3}
+  .course-line .desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(12.5px,1vw,16px);opacity:.8;line-height:1.6}
+  .course-line .tag{font-family:var(--mono);font-size:max(10px,.76vw);letter-spacing:.2em;text-transform:uppercase;opacity:.58;margin-bottom:.2vh}
+
+  /* ---- partner-grid (Page 13) ---- */
+  .partner-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2vh 3.5vw;max-width:min(1220px,96vw);width:100%}
+  .partner-box{display:flex;flex-direction:column;gap:.7vh;padding:1.7vh 1.4vw;border-top:2px solid rgba(127,127,127,.4);border-bottom:1px solid rgba(127,127,127,.2)}
+  .partner-box .p-tag{font-family:var(--mono);font-size:max(10px,.74vw);letter-spacing:.22em;text-transform:uppercase;opacity:.56}
+  .partner-box .p-type{font-family:var(--serif-zh);font-weight:700;font-size:clamp(17px,1.65vw,26px);line-height:1.2}
+  .partner-box .p-names{font-family:var(--sans-zh);font-weight:400;font-size:clamp(12.5px,.98vw,16px);line-height:1.65;opacity:.85}
+  .partner-note{margin-top:2vh;font-family:var(--serif-zh);font-size:clamp(13px,1.05vw,17px);opacity:.72;padding-left:1vw;border-left:2px solid rgba(127,127,127,.45)}
+
+  /* ---- about-split (Page 14) ---- */
+  .about-split{display:grid;grid-template-columns:1.15fr 1fr;gap:2.4vh 3.6vw;max-width:min(1240px,96vw);width:100%;align-items:start}
+  .bio-col{display:flex;flex-direction:column;gap:1.3vh}
+  .bio-col h3,.cert-col h3{font-family:var(--mono);font-size:max(10.5px,.78vw);letter-spacing:.22em;text-transform:uppercase;opacity:.58;padding-bottom:.6vh;border-bottom:1px solid rgba(127,127,127,.28)}
+  .bio-col p{font-family:var(--sans-zh);font-size:clamp(12.5px,.95vw,16px);line-height:1.65;opacity:.86}
+  .cert-col{display:flex;flex-direction:column;gap:1.2vh}
+  .cert-list{list-style:none;display:flex;flex-direction:column;gap:.9vh}
+  .cert-list li{display:grid;grid-template-columns:9.5em 1fr;gap:.4vh 1vw;padding-bottom:.8vh;border-bottom:1px solid rgba(127,127,127,.18);font-size:clamp(12px,.88vw,15px);line-height:1.5;align-items:baseline}
+  .cert-list .c-k{font-family:var(--mono);font-size:max(10.5px,.76vw);font-weight:500;opacity:.68}
+  .cert-list .c-v{font-family:var(--sans-zh);opacity:.88}
+  .kit-link{margin-top:.6vh;display:inline-flex;align-items:center;gap:.5em;font-family:var(--mono);font-size:max(11px,.8vw);letter-spacing:.08em;color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.18em;align-self:flex-start;opacity:.82;transition:opacity .2s}
+  .kit-link:hover{opacity:1}
+
+  /* ---- service-grid (Page 15) ---- */
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8vh 2vw;max-width:min(1240px,96vw);width:100%}
+  .service-card{display:flex;flex-direction:column;gap:.8vh;padding:1.7vh 1.3vw;border:1px solid rgba(127,127,127,.3);border-radius:5px;background:rgba(var(--paper-rgb),.045)}
+  .service-card .s-no{font-family:var(--serif-en);font-style:italic;font-size:clamp(12px,1.1vw,18px);opacity:.48}
+  .service-card h3{font-family:var(--serif-zh);font-weight:700;font-size:clamp(16px,1.5vw,24px);line-height:1.25}
+  .service-card p{font-family:var(--sans-zh);font-size:clamp(12px,.9vw,15px);line-height:1.58;opacity:.82}
 
   /* contact-form：CTA 頁聯繫表單 */
-  .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:1.6vh 2vw;max-width:min(820px,94vw)}
+  .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:1.4vh 2vw;max-width:min(840px,94vw)}
   .contact-form .full{grid-column:1/-1}
-  .contact-form label{display:flex;flex-direction:column;gap:.5vh;font-family:var(--mono);font-size:max(10px,.78vw);letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+  .contact-form label{display:flex;flex-direction:column;gap:.45vh;font-family:var(--mono);font-size:max(10px,.76vw);letter-spacing:.2em;text-transform:uppercase;opacity:.65}
   .contact-form .req::after{content:' *';opacity:.6}
-  .contact-form input,.contact-form select,.contact-form textarea{font-family:var(--sans-zh);font-size:max(14px,1.05vw);padding:.9vh 1vw;background:rgba(var(--paper-rgb),.06);border:1px solid rgba(var(--paper-rgb),.18);color:inherit;border-radius:3px;outline:none;transition:border-color .2s,background .2s;letter-spacing:.01em}
+  .contact-form input,.contact-form select,.contact-form textarea{font-family:var(--sans-zh);font-size:max(14px,1vw);padding:.85vh 1vw;background:rgba(var(--paper-rgb),.06);border:1px solid rgba(var(--paper-rgb),.18);color:inherit;border-radius:3px;outline:none;transition:border-color .2s,background .2s;letter-spacing:.01em}
   .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:rgba(var(--paper-rgb),.55);background:rgba(var(--paper-rgb),.1)}
-  .contact-form textarea{resize:vertical;min-height:9vh;font-family:var(--sans-zh)}
+  .contact-form textarea{resize:vertical;min-height:8vh;font-family:var(--sans-zh)}
   .contact-form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 1.4vw) 50%,calc(100% - 1vw) 50%;background-size:.4vw .4vw;background-repeat:no-repeat;padding-right:2.6vw}
   .contact-form select option{background:var(--ink);color:var(--paper)}
   .slide.light .contact-form input,.slide.light .contact-form select,.slide.light .contact-form textarea{background:rgba(var(--ink-rgb),.04);border-color:rgba(var(--ink-rgb),.18)}
   .slide.light .contact-form select option{background:var(--paper);color:var(--ink)}
   .contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-  .contact-form-actions{display:flex;align-items:center;gap:1.6vw;margin-top:1.4vh;flex-wrap:wrap}
-  .contact-form button{font-family:var(--mono);font-size:max(11px,.88vw);letter-spacing:.2em;text-transform:uppercase;padding:1.2vh 2.2vw;background:transparent;border:1px solid currentColor;color:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .contact-form-actions{display:flex;align-items:center;gap:1.6vw;margin-top:1vh;flex-wrap:wrap}
+  .contact-form button{font-family:var(--mono);font-size:max(11px,.86vw);letter-spacing:.2em;text-transform:uppercase;padding:1.1vh 2vw;background:transparent;border:1px solid currentColor;color:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
   .slide.dark .contact-form button:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
   .slide.light .contact-form button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .contact-form button:disabled{opacity:.5;cursor:wait;background:transparent !important;color:inherit !important;border-color:currentColor !important}
-  /* 手機：表單改單欄、字級放大、padding 統一 */
-  @media (max-width:768px){
-    .contact-form{grid-template-columns:1fr;gap:1.4vh 0;max-width:100%}
-    .contact-form input,.contact-form select,.contact-form textarea{font-size:max(15px,3.6vw);padding:1.2vh 3vw}
-    .contact-form label{font-size:max(11px,2.6vw);letter-spacing:.18em}
-    .contact-form button{font-size:max(12px,3vw);padding:1.4vh 5vw}
-    .contact-form select{padding-right:6vw;background-position:calc(100% - 3vw) 50%,calc(100% - 2vw) 50%;background-size:1.5vw 1.5vw}
-  }
   .form-status{font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.18em;text-transform:uppercase;opacity:0;transition:opacity .3s;line-height:1.5}
   .form-status.show{opacity:.85}
   .form-status.error{color:#ff8a80}
 
-  /* feature-card：單課程詳述頁用（Page 應用設計、圖像、自動化）*/
-  .feature-card{padding:3.2vh 2.2vw;border:1px solid currentColor;border-color:rgba(127,127,127,.35);border-radius:6px;display:flex;flex-direction:column;gap:1.6vh}
+  /* feature-card：單課程詳述頁用 */
+  .feature-card{padding:3vh 2.4vw;border:1px solid rgba(127,127,127,.35);border-radius:6px;display:flex;flex-direction:column;gap:1.5vh;max-width:min(920px,94vw)}
   .slide.dark .feature-card{background:rgba(var(--paper-rgb),.04)}
   .slide.light .feature-card{background:rgba(var(--ink-rgb),.03)}
-  .feature-card .name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(22px,2.6vw,42px);line-height:1.2}
-  .feature-card .desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(14px,1.15vw,20px);line-height:1.7;opacity:.85}
-  .feature-card .tools{font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.18em;text-transform:uppercase;opacity:.6;margin-top:.6vh}
+  .feature-card .tag{font-family:var(--mono);font-size:max(10.5px,.8vw);letter-spacing:.2em;text-transform:uppercase;opacity:.58}
+  .feature-card .name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(22px,2.5vw,40px);line-height:1.2}
+  .feature-card .desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(14px,1.12vw,19px);line-height:1.7;opacity:.85}
+  .feature-card .tools{font-family:var(--mono);font-size:max(11px,.82vw);letter-spacing:.14em;opacity:.62;margin-top:.4vh}
 
-  /* ---- roadmap：學習路徑頁（Page 3）4 欄橫向，欄間箭頭 ---- */
-  .roadmap{display:flex;align-items:stretch;gap:0;width:100%;max-width:min(1320px,98vw);margin-top:1.4vh}
-  .roadmap-stage{flex:1 1 0;display:flex;flex-direction:column;min-width:0;padding:1.6vh 1.1vw 0;border-top:2px solid currentColor;border-color:rgba(127,127,127,.45)}
+  /* ---- roadmap：學習路徑頁（Page 3）4 欄橫向 ---- */
+  .roadmap{display:flex;align-items:stretch;gap:0;width:100%;max-width:min(1320px,98vw);margin-top:.6vh}
+  .roadmap-stage{flex:1 1 0;display:flex;flex-direction:column;min-width:0;padding:1.4vh 1vw 0;border-top:2px solid rgba(127,127,127,.45)}
   .roadmap-stage .r-lv{font-family:var(--mono);font-size:max(9px,.66vw);letter-spacing:.2em;text-transform:uppercase;opacity:.5}
-  .roadmap-stage .r-zh{font-family:var(--serif-zh);font-weight:700;font-size:clamp(17px,1.85vw,29px);line-height:1.16;margin-top:.2vh}
-  .r-seg{margin-top:1.3vh;display:flex;flex-direction:column;gap:.35vh}
+  .roadmap-stage .r-zh{font-family:var(--serif-zh);font-weight:700;font-size:clamp(17px,1.8vw,28px);line-height:1.16;margin-top:.2vh}
+  .r-seg{margin-top:1.1vh;display:flex;flex-direction:column;gap:.3vh}
   .r-seg .r-label{font-family:var(--mono);font-size:max(8.5px,.62vw);letter-spacing:.16em;text-transform:uppercase;opacity:.46}
-  .r-seg .r-text{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11px,.85vw,14.5px);line-height:1.5;opacity:.82}
+  .r-seg .r-text{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11px,.83vw,14px);line-height:1.48;opacity:.82}
   .r-seg .r-text.r-outcome{font-family:var(--serif-zh);font-weight:600;opacity:.96}
-  .r-seg.r-next{margin-top:1.5vh}
-  .r-seg.r-next .r-text{font-family:var(--serif-zh);font-weight:600;font-size:clamp(11px,.86vw,15px);line-height:1.45;opacity:.92;padding:1vh .9vw;border-left:2px solid currentColor;border-color:rgba(127,127,127,.55)}
-  .roadmap-arrow{flex:0 0 auto;display:flex;align-items:flex-start;justify-content:center;width:clamp(20px,2.6vw,44px);padding-top:4vh;font-family:var(--serif-en);font-size:clamp(16px,1.9vw,28px);opacity:.4}
+  .r-seg.r-next{margin-top:1.2vh}
+  .r-seg.r-next .r-text{font-family:var(--serif-zh);font-weight:600;font-size:clamp(11px,.84vw,14.5px);line-height:1.42;opacity:.92;padding:.9vh .8vw;border-left:2px solid rgba(127,127,127,.55)}
+  .roadmap-arrow{flex:0 0 auto;display:flex;align-items:flex-start;justify-content:center;width:clamp(18px,2.2vw,38px);padding-top:3.5vh;font-family:var(--serif-en);font-size:clamp(15px,1.7vw,26px);opacity:.4}
 
-  /* ---- subpath：GenAI 通用子路徑（Page 4）2 段式：入門 4 卡橫排 → 匯流 → 進階 3 卡橫排 ---- */
-  .subpath{display:flex;flex-direction:column;width:100%;max-width:min(1300px,98vw);margin-top:1.4vh;gap:1.2vh}
+  /* ---- subpath：系統進階路徑（Page 5）4 卡橫排 ---- */
+  .subpath{display:flex;flex-direction:column;width:100%;max-width:min(1320px,98vw);margin-top:1vh;gap:1.2vh}
   .sp-band{display:flex;flex-direction:column}
-  .sp-band-label{font-family:var(--mono);font-size:max(9px,.66vw);letter-spacing:.18em;text-transform:uppercase;opacity:.55;padding-bottom:.7vh;margin-bottom:1.1vh;border-bottom:1px solid currentColor;border-color:rgba(127,127,127,.42)}
-  .sp-row{display:flex;align-items:stretch;gap:1vw}
-  .sp-card{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:.3vh;padding:1.5vh 1.1vw;border:1px solid currentColor;border-color:rgba(127,127,127,.32);border-radius:5px}
+  .sp-band-label{font-family:var(--mono);font-size:max(9.5px,.68vw);letter-spacing:.18em;text-transform:uppercase;opacity:.58;padding-bottom:.7vh;margin-bottom:1.2vh;border-bottom:1px solid rgba(127,127,127,.42)}
+  .sp-row{display:flex;align-items:stretch;gap:.8vw}
+  .sp-card{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:.45vh;padding:1.6vh 1.1vw;border:1px solid rgba(127,127,127,.32);border-radius:5px}
   .slide.light .sp-card{background:rgba(var(--ink-rgb),.035)}
   .slide.dark .sp-card{background:rgba(var(--paper-rgb),.045)}
-  .sp-card .sp-tag{font-family:var(--mono);font-size:max(8.5px,.6vw);letter-spacing:.13em;text-transform:uppercase;opacity:.55;line-height:1.4}
-  .sp-card .sp-name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(15px,1.5vw,25px);line-height:1.2;margin-top:.25vh}
-  .sp-card .sp-desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11px,.84vw,14px);line-height:1.55;opacity:.8;margin-top:.35vh}
+  .sp-card .sp-tag{font-family:var(--mono);font-size:max(9px,.64vw);letter-spacing:.13em;text-transform:uppercase;opacity:.58;line-height:1.4}
+  .sp-card .sp-name{font-family:var(--serif-zh);font-weight:700;font-size:clamp(15px,1.42vw,23px);line-height:1.24;margin-top:.25vh}
+  .sp-card .sp-desc{font-family:var(--sans-zh);font-weight:400;font-size:clamp(11px,.84vw,14.5px);line-height:1.55;opacity:.82;margin-top:.35vh}
   .sp-card .sp-link{font-family:var(--serif-zh);font-weight:600;font-size:clamp(10.5px,.8vw,13.5px);line-height:1.42;opacity:.9;margin-top:auto;padding-top:.9vh}
-  .sp-arrow{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:clamp(22px,2.6vw,46px);font-family:var(--serif-en);font-size:clamp(18px,2vw,30px);opacity:.42}
-  .sp-merge{display:flex;align-items:center;gap:.7vw;font-family:var(--serif-zh);font-weight:600;font-size:clamp(11px,.86vw,15px);line-height:1.4;opacity:.85}
-  .sp-merge::before{content:"↓";font-family:var(--serif-en);font-weight:700;font-size:1.5em;line-height:.7;opacity:.55}
+  .sp-arrow{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:clamp(18px,2vw,34px);font-family:var(--serif-en);font-size:clamp(16px,1.8vw,26px);opacity:.42}
 
   /* ---- nav ---- */
-  #nav{position:fixed;left:50%;bottom:2.6vh;transform:translateX(-50%);z-index:30;display:flex;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-  #nav .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s ease;border:0;padding:0}
+  #nav{position:fixed;left:50%;bottom:2.4vh;transform:translateX(-50%);z-index:30;display:flex;gap:8px;padding:7px 13px;border-radius:999px;background:rgba(0,0,0,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  #nav .dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s ease;border:0;padding:0}
   #nav .dot:hover{background:rgba(255,255,255,.5);transform:scale(1.15)}
-  #nav .dot.active{background:rgba(255,255,255,.95);width:22px;border-radius:999px}
+  #nav .dot.active{background:rgba(255,255,255,.95);width:20px;border-radius:999px}
   body.light-bg #nav{background:rgba(255,255,255,.25)}
   body.light-bg #nav .dot{background:rgba(var(--ink-rgb),.25)}
   body.light-bg #nav .dot.active{background:rgba(var(--ink-rgb),.9)}
-  #hint{position:fixed;bottom:3vh;right:3vw;z-index:30;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.4;mix-blend-mode:difference;color:#aaa}
+  #hint{position:fixed;bottom:2.8vh;right:3vw;z-index:30;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.4;mix-blend-mode:difference;color:#aaa}
 
-  /* ---- 动效 ---- */
+  /* ---- 動效 ---- */
   [data-anim]{opacity:1}
   body.motion-ready [data-anim]{opacity:0}
   body.motion-ready [data-anim="left"]{transform:translateX(-24px)}
@@ -235,21 +225,44 @@
   body.motion-ready [data-anim="line"]{opacity:0;transform:translateY(10px)}
   body.motion-ready [data-animate="pipeline"] [data-anim]{opacity:.15}
 
+  /* ---- 短視窗（如 1280x720）垂直緊湊適配 ---- */
+  @media (max-height:780px) and (min-width:901px){
+    .slide{padding:4.2vh 5.5vw 8vh 5.5vw}
+    .frame{padding-top:1.2vh}
+    .slide-head{gap:.5vh;margin-bottom:1.3vh}
+    .h-xl{font-size:clamp(28px,4.4vw,64px)}
+    .lead{font-size:clamp(14px,1.35vw,21px);line-height:1.42}
+    .map-grid{gap:.9vh 2.6vw}
+    .map-item{padding:.95vh 1vw;gap:.3vh}
+    .map-item .name{font-size:clamp(15px,1.3vw,20px)}
+    .map-item .desc{font-size:clamp(11px,.84vw,13.5px);line-height:1.38}
+    .course-grid-2,.course-grid-3{gap:1.2vh 1.6vw}
+    .course-grid-4{gap:1vh 1vw}
+    .course-card{padding:1.1vh 1vw;gap:.35vh}
+    .course-card .c-name{font-size:clamp(13.5px,1.22vw,18px)}
+    .course-card .c-desc{font-size:clamp(11px,.82vw,13.5px);line-height:1.4}
+    .course-grid-4 .course-card{padding:1vh .85vw}
+    .course-grid-4 .course-card .c-name{font-size:clamp(13px,1.12vw,17px)}
+    .course-grid-4 .course-card .c-desc{font-size:clamp(10.5px,.76vw,12.5px);line-height:1.38}
+    .partner-grid{gap:1.3vh 2.8vw}
+    .partner-box{padding:1.2vh 1.2vw;gap:.45vh}
+    .partner-note{margin-top:1.2vh}
+    .bio-col p,.cert-list li{font-size:clamp(11.5px,.86vw,14px);line-height:1.5}
+    .service-card{padding:1.2vh 1.1vw;gap:.5vh}
+    .pipeline-section{margin-top:1.8vh;padding-top:1.4vh}
+    .roadmap-stage{padding:1vh .8vw 0}
+    .r-seg{margin-top:.8vh}
+    .r-seg.r-next{margin-top:.9vh}
+    .r-seg .r-text{font-size:clamp(10.5px,.8vw,13px);line-height:1.38}
+    .contact-form{gap:1vh 1.8vw}
+    .contact-form textarea{min-height:6vh}
+  }
+
   @media (max-width:900px){
     .pipeline{grid-template-columns:repeat(2,1fr)}
-    .grid-2-7-5,.grid-2-6-6,.grid-2-8-4{grid-template-columns:1fr}
-    .grid-6{grid-template-columns:repeat(2,1fr);gap:3vh 4vw}
-    .grid-4{grid-template-columns:1fr;grid-template-rows:auto;gap:1.8vh 0;align-content:start}
-    .grid-3{grid-template-columns:1fr;gap:2vh 0;align-content:start}
-    .grid-3-3{grid-template-columns:repeat(2,1fr)}
+    .map-grid,.course-grid-2,.course-grid-3,.course-grid-4,.partner-grid,.about-split,.service-grid{grid-template-columns:1fr}
     .slide{padding:4vh 5vw 8vh 5vw}
     .frame{overflow-y:auto;-webkit-overflow-scrolling:touch;padding-right:1vw;scrollbar-width:thin}
-    .frame[style*="padding-top:6vh"],.frame[style*="padding-top:5vh"]{padding-top:2vh !important}
-    .frame[style*="margin-top:6vh"]{margin-top:3vh !important}
-    .grid-4 .stat-card .stat-nb,.grid-3 .stat-card .stat-nb{font-size:clamp(30px,6.4vw,48px)}
-    .stat-card{padding-top:1.2vh}
-    .stat-card .stat-note{margin-top:.4vh}
-    /* roadmap / subpath：手機改縱向堆疊，欄間箭頭轉向下 */
     .roadmap,.subpath{flex-direction:column;max-width:100%}
     .roadmap-stage{padding:1.4vh 0 0}
     .roadmap-arrow{width:100%;padding:.6vh 0;transform:rotate(90deg)}
@@ -258,57 +271,67 @@
     .sp-row .sp-arrow{width:100%;padding:.3vh 0;transform:rotate(90deg)}
     .sp-card .sp-link{margin-top:1vh}
   }
+  @media (max-width:768px){
+    .contact-form{grid-template-columns:1fr;gap:1.4vh 0;max-width:100%}
+    .contact-form input,.contact-form select,.contact-form textarea{font-size:max(15px,3.6vw);padding:1.2vh 3vw}
+    .contact-form label{font-size:max(11px,2.6vw);letter-spacing:.18em}
+    .contact-form button{font-size:max(12px,3vw);padding:1.4vh 5vw}
+    .contact-form select{padding-right:6vw;background-position:calc(100% - 3vw) 50%,calc(100% - 2vw) 50%;background-size:1.5vw 1.5vw}
+  }
   @media (max-width:600px){
     .pipeline{grid-template-columns:1fr}
-    .grid-6{grid-template-columns:1fr;gap:2.4vh 0}
-    .grid-3-3{grid-template-columns:1fr}
   }
 
-
-
-
-
-/* mobile-reader-mode v7.1 catalog — Codex consult 0e6bc391+d4a34d90 採納 */
-html.mobile-reader, html.mobile-reader body { overflow: auto !important; height: auto !important }
-html.mobile-reader #deck { width: 100% !important; transform: none !important; display: block !important; height: auto !important; flex-direction: column !important; position: static !important; inset: auto !important }
-html.mobile-reader .slide { width: 100% !important; height: auto !important; min-height: auto !important; flex: 0 0 auto !important; padding: 6vw 6vw 8vw 6vw !important; overflow: visible !important; margin-bottom: 4vw; position: relative }
-html.mobile-reader .slide::after { content: ""; display: block; position: absolute; bottom: -2vw; left: 0; right: 0; height: 4vw; background: linear-gradient(180deg, transparent 0%, rgba(127,127,127,.08) 50%, transparent 100%); pointer-events: none }
-html.mobile-reader .slide.dark + .slide.light, html.mobile-reader .slide.light + .slide.dark { margin-top: 0 !important }
-html.mobile-reader .slide.dark + .slide.dark, html.mobile-reader .slide.light + .slide.light { border-top: 3px solid rgba(127,127,127,.32); padding-top: 8vw !important }
-html.mobile-reader .slide::before, html.mobile-reader .slide::after { display: none !important }
-html.mobile-reader .frame { display: flex !important; flex-direction: column !important; gap: 1.6vh !important; align-content: flex-start !important; align-items: flex-start !important; justify-content: flex-start !important; min-height: auto !important; padding-top: 0 !important; overflow: visible !important }
-html.mobile-reader .h-hero { font-size: clamp(34px, 11vw, 64px) !important; line-height: 1.08 !important }
-html.mobile-reader .h-xl { font-size: clamp(24px, 7.5vw, 44px) !important; line-height: 1.12 !important }
-html.mobile-reader .h-sub { font-size: clamp(18px, 5.2vw, 30px) !important; line-height: 1.25 !important }
-html.mobile-reader .h-md { font-size: clamp(15px, 4vw, 22px) !important; line-height: 1.3 !important }
-html.mobile-reader .lead { font-size: clamp(15px, 4.2vw, 22px) !important; line-height: 1.55 !important }
-html.mobile-reader .body-zh, html.mobile-reader p, html.mobile-reader li { font-size: clamp(14px, 3.8vw, 18px) !important; line-height: 1.7 !important }
-html.mobile-reader .meta-row { font-size: 11px !important; gap: .4em 1em !important; flex-wrap: wrap !important }
-html.mobile-reader .level-row { grid-template-columns: 1fr !important; padding: 1.4vh 0 !important; gap: .4vh !important }
-html.mobile-reader .level-zh { font-size: clamp(18px, 5vw, 26px) !important }
-html.mobile-reader .level-audience, html.mobile-reader .level-courses { font-size: clamp(13px, 3.6vw, 16px) !important; line-height: 1.5 }
-html.mobile-reader .pillar { padding: 2vw 4vw !important }
-html.mobile-reader .partner-card, html.mobile-reader .course-line { padding: 2vw 0 !important }
-html.mobile-reader .partner-card .name, html.mobile-reader .course-line .name { font-size: clamp(16px, 4.5vw, 22px) !important }
-/* roadmap / subpath 手機長頁模式：縱向堆疊、字級放大、箭頭轉向下 */
-html.mobile-reader .roadmap, html.mobile-reader .sp-row { flex-direction: column !important; max-width: 100% !important }
-html.mobile-reader .roadmap-stage { padding: 2vw 0 0 !important }
-html.mobile-reader .roadmap .roadmap-arrow, html.mobile-reader .sp-row .sp-arrow { width: 100% !important; padding: 1vh 0 !important; transform: rotate(90deg) !important }
-html.mobile-reader .r-seg.r-next, html.mobile-reader .sp-card .sp-link { margin-top: 1.4vh !important }
-html.mobile-reader .roadmap-stage .r-zh { font-size: clamp(18px, 5vw, 26px) !important }
-html.mobile-reader .r-seg .r-text, html.mobile-reader .r-seg.r-next .r-text, html.mobile-reader .sp-card .sp-desc, html.mobile-reader .sp-card .sp-link, html.mobile-reader .sp-merge { font-size: clamp(13px, 3.6vw, 16px) !important; line-height: 1.55 !important }
-html.mobile-reader .sp-card .sp-name { font-size: clamp(16px, 4.5vw, 22px) !important }
-html.mobile-reader canvas.bg { display: none !important }
-html.mobile-reader #portrait-hint, html.mobile-reader #nav, html.mobile-reader #hint { display: none !important }
-html.mobile-reader::before { content: "✱ 手機橫版閱讀模式 · 向下捲動瀏覽全部頁面"; display: block; position: sticky; top: 0; z-index: 100; padding: 8px 4vw; background: rgba(0,0,0,.85); color: #fff; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-align: center }
-
-
-html.mobile-reader [style*="grid-template-columns:repeat(2,1fr)"], html.mobile-reader [style*="grid-template-columns: repeat(2,1fr)"], html.mobile-reader [style*="grid-template-columns:repeat(3,1fr)"] { grid-template-columns: 1fr !important }
-html.mobile-reader .frame[style*="padding-top"] { padding-top: 0 !important }
-html.mobile-reader { padding-bottom: 12vh } /* 避開 iOS Safari URL bar */
-
-html.mobile-reader [data-anim], html.mobile-reader [data-animate], html.mobile-reader [data-anim] *, html.mobile-reader [data-animate] *, html.mobile-reader .slide [data-anim], html.mobile-reader .slide [data-animate] { opacity: 1 !important; transform: none !important; visibility: visible !important; filter: none !important; clip-path: none !important }
-html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], html.mobile-reader [data-anim="right"], html.mobile-reader [data-anim="up"], html.mobile-reader [data-anim="down"] { opacity: 1 !important; transform: none !important }
+  /* mobile-reader-mode v7.1 catalog */
+  html.mobile-reader, html.mobile-reader body { overflow: auto !important; height: auto !important }
+  html.mobile-reader #deck { width: 100% !important; transform: none !important; display: block !important; height: auto !important; flex-direction: column !important; position: static !important; inset: auto !important }
+  html.mobile-reader .slide { width: 100% !important; height: auto !important; min-height: auto !important; flex: 0 0 auto !important; padding: 6vw 6vw 8vw 6vw !important; overflow: visible !important; margin-bottom: 4vw; position: relative }
+  html.mobile-reader .slide.dark + .slide.light, html.mobile-reader .slide.light + .slide.dark { margin-top: 0 !important }
+  html.mobile-reader .slide.dark + .slide.dark, html.mobile-reader .slide.light + .slide.light { border-top: 3px solid rgba(127,127,127,.32); padding-top: 8vw !important }
+  html.mobile-reader .slide::before, html.mobile-reader .slide::after { display: none !important }
+  html.mobile-reader .frame { display: flex !important; flex-direction: column !important; gap: 1.6vh !important; align-content: flex-start !important; align-items: stretch !important; justify-content: flex-start !important; min-height: auto !important; padding-top: 0 !important; overflow: visible !important }
+  html.mobile-reader .h-hero { font-size: clamp(34px, 11vw, 64px) !important; line-height: 1.08 !important }
+  html.mobile-reader .h-xl { font-size: clamp(24px, 7.5vw, 44px) !important; line-height: 1.12 !important }
+  html.mobile-reader .h-sub { font-size: clamp(18px, 5.2vw, 30px) !important; line-height: 1.25 !important }
+  html.mobile-reader .h-md { font-size: clamp(15px, 4vw, 22px) !important; line-height: 1.3 !important }
+  html.mobile-reader .lead { font-size: clamp(15px, 4.2vw, 22px) !important; line-height: 1.55 !important }
+  html.mobile-reader p, html.mobile-reader li { font-size: clamp(14px, 3.8vw, 18px) !important; line-height: 1.68 !important }
+  html.mobile-reader .meta-row { font-size: 11px !important; gap: .4em 1em !important; flex-wrap: wrap !important }
+  html.mobile-reader .map-grid,
+  html.mobile-reader .course-grid-2,
+  html.mobile-reader .course-grid-3,
+  html.mobile-reader .course-grid-4,
+  html.mobile-reader .partner-grid,
+  html.mobile-reader .about-split,
+  html.mobile-reader .service-grid,
+  html.mobile-reader .pipeline { grid-template-columns: 1fr !important; gap: 1.4vh 0 !important }
+  html.mobile-reader .map-item,
+  html.mobile-reader .course-card,
+  html.mobile-reader .partner-box,
+  html.mobile-reader .service-card { padding: 3vw 3.5vw !important }
+  html.mobile-reader .map-item .name,
+  html.mobile-reader .course-card .c-name,
+  html.mobile-reader .partner-box .p-type,
+  html.mobile-reader .service-card h3 { font-size: clamp(16px, 4.4vw, 22px) !important }
+  html.mobile-reader .map-item .desc,
+  html.mobile-reader .course-card .c-desc,
+  html.mobile-reader .partner-box .p-names,
+  html.mobile-reader .service-card p,
+  html.mobile-reader .step-desc { font-size: clamp(13px, 3.6vw, 16px) !important; line-height: 1.55 !important }
+  html.mobile-reader .cert-list li { grid-template-columns: 1fr !important; gap: .2vh !important }
+  html.mobile-reader .roadmap, html.mobile-reader .sp-row { flex-direction: column !important; max-width: 100% !important }
+  html.mobile-reader .roadmap-stage { padding: 2vw 0 0 !important }
+  html.mobile-reader .roadmap .roadmap-arrow, html.mobile-reader .sp-row .sp-arrow { width: 100% !important; padding: 1vh 0 !important; transform: rotate(90deg) !important }
+  html.mobile-reader .r-seg.r-next, html.mobile-reader .sp-card .sp-link { margin-top: 1.4vh !important }
+  html.mobile-reader .roadmap-stage .r-zh { font-size: clamp(18px, 5vw, 26px) !important }
+  html.mobile-reader .r-seg .r-text, html.mobile-reader .r-seg.r-next .r-text, html.mobile-reader .sp-card .sp-desc, html.mobile-reader .sp-card .sp-link { font-size: clamp(13px, 3.6vw, 16px) !important; line-height: 1.55 !important }
+  html.mobile-reader .sp-card .sp-name { font-size: clamp(16px, 4.5vw, 22px) !important }
+  html.mobile-reader canvas.bg { display: none !important }
+  html.mobile-reader #portrait-hint, html.mobile-reader #nav, html.mobile-reader #hint { display: none !important }
+  html.mobile-reader::before { content: "✱ 手機閱讀模式 · 向下捲動瀏覽全部頁面"; display: block; position: sticky; top: 0; z-index: 100; padding: 8px 4vw; background: rgba(0,0,0,.85); color: #fff; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-align: center }
+  html.mobile-reader { padding-bottom: 12vh }
+  html.mobile-reader [data-anim], html.mobile-reader [data-animate], html.mobile-reader [data-anim] *, html.mobile-reader [data-animate] *, html.mobile-reader .slide [data-anim], html.mobile-reader .slide [data-animate] { opacity: 1 !important; transform: none !important; visibility: visible !important; filter: none !important; clip-path: none !important }
+  html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], html.mobile-reader [data-anim="right"], html.mobile-reader [data-anim="up"], html.mobile-reader [data-anim="down"] { opacity: 1 !important; transform: none !important }
 </style>
 </head>
 <body>
@@ -319,71 +342,112 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
 
 <div id="deck">
 
-<!-- =============== Page 1 · Cover =============== -->
+<!-- =============== Page 01 · Cover =============== -->
 <section class="slide hero dark">
   <div class="chrome">
     <div>Course Catalog · 2026</div>
-    <div>Vol.01</div>
+    <div>01 / 17</div>
   </div>
-  <div class="frame" style="display:grid; gap:4vh; align-content:center; min-height:80vh">
+  <div class="frame cover-frame">
     <div class="kicker" data-anim>對外提案 · For Partners</div>
     <h1 class="h-hero" data-anim>課程資源庫</h1>
     <h2 class="h-sub" data-anim>Course Catalog · 2026</h2>
-    <p class="lead" style="max-width:min(720px,92vw)" data-anim>
-      從 3 小時入門到 140 小時職訓，橫跨六大方向，<br>
+    <p class="lead" style="max-width:min(760px,92vw)" data-anim>
+      3 小時講座到 140 小時職訓，橫跨八大授課方向、34 門客製化課程（2–140 小時），<br>
       課程可按時數、客群、情境自由重組。
     </p>
     <div class="meta-row" data-anim>
-      <span>弄一下工作室</span><span>·</span><span>教學設計與課程開發</span><span>·</span><a href="mailto:sky8697@gmail.com" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.1em;opacity:.85">sky8697@gmail.com</a>
+      <span>弄一下工作室 Mr. Pai Studio</span><span>·</span>
+      <span>講師 白辰幃</span><span>·</span>
+      <span>15+ 年授課資歷</span><span>·</span>
+      <a href="https://mrpaistudio.com/" target="_blank" rel="noopener">mrpaistudio.com</a><span>·</span>
+      <a href="mailto:sky8697@gmail.com">sky8697@gmail.com</a>
     </div>
   </div>
   <div class="foot">
-    <div>一份可立即合作的教學資源清單</div>
-    <div>— 2026 —</div>
+    <div>AI 與自動化課程，學員回到座位就用得上</div>
+    <div>Page 01 · Cover</div>
   </div>
 </section>
 
-<!-- =============== Page 2 · 主題地圖 =============== -->
+<!-- =============== Page 02 · 主題地圖（八大授課方向） =============== -->
 <section class="slide hero light">
   <div class="chrome">
     <div>Course Map · 主題地圖</div>
-    <div>02 / 12</div>
+    <div>02 / 17</div>
   </div>
-  <div class="frame" style="padding-top:4vh">
-    <div class="kicker" data-anim>Course Map · 一頁一方向</div>
-    <h2 class="h-xl" data-anim>六個方向</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:4vh; max-width:min(720px,92vw)" data-anim>
-      生成式 AI 是核心、再分三條軸；<br>
-      認證、數位行銷、自動化三線各自獨立。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Course Map · 八大方向 · 34 門課 · 點擊卡片跳轉</div>
+      <h2 class="h-xl" data-anim>八大授課方向</h2>
+      <p class="lead" data-anim>
+        以生成式 AI 為核心延伸三條軸線，另涵蓋認證輔導、數位行銷、自動化、UI/UX 與平面設計軟體、職涯發展。
+      </p>
+    </div>
 
-    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:1vh 4vw; max-width:min(960px,94vw)">
-      <div class="course-line" data-anim><div class="tag">01 · GenAI</div><div class="name">生成式 AI · 通用</div><div class="desc">提示詞工程 + 文書 / 知識管理 + 工作流整合</div></div>
-      <div class="course-line" data-anim><div class="tag">02 · GenAI</div><div class="name">生成式 AI · 應用程式設計</div><div class="desc">不寫程式，用 AI 做出可運行的網頁應用</div></div>
-      <div class="course-line" data-anim><div class="tag">03 · GenAI</div><div class="name">生成式 AI · 商業圖像生成</div><div class="desc">AI 設計流水線 PM 思維，不需要專業設計軟體背景</div></div>
-      <div class="course-line" data-anim><div class="tag">04 · Cert</div><div class="name">AI 認證輔導</div><div class="desc">CCS 國際認證 + iPAS 國家級認證</div></div>
-      <div class="course-line" data-anim><div class="tag">05 · Marketing</div><div class="name">數位行銷 × 網站數據</div><div class="desc">SEO / GA4 / GTM / 廣告 / Looker Studio 完整資料閉環</div></div>
-      <div class="course-line" data-anim><div class="tag">06 · Automation</div><div class="name">自動化工作流</div><div class="desc">從視覺化雲端自動化入門，到本機部署處理大量資料</div></div>
+    <div class="map-grid">
+      <button type="button" class="map-item" data-go="3" data-anim>
+        <div class="map-item-top"><span class="tag">01 · GenAI General</span><span class="hrs">2–140h · 11 門課</span></div>
+        <div class="name">生成式 AI · 通用</div>
+        <div class="desc">從問對問題、寫好文書與知識庫管理，到把 AI 整合進跨部門日常工作流</div>
+      </button>
+      <button type="button" class="map-item" data-go="5" data-anim>
+        <div class="map-item-top"><span class="tag">02 · GenAI App Building</span><span class="hrs">6–15h · 1 門課</span></div>
+        <div class="name">生成式 AI · 應用程式設計</div>
+        <div class="desc">不寫一行程式碼，靠提示詞用 AI 做出報價試算、查檢表等可分享的網頁小工具</div>
+      </button>
+      <button type="button" class="map-item" data-go="6" data-anim>
+        <div class="map-item-top"><span class="tag">03 · GenAI Imagery</span><span class="hrs">2–12h · 3 門課</span></div>
+        <div class="name">生成式 AI · 商業圖像</div>
+        <div class="desc">無需專業設計軟體背景，學會下需求、控風格與驗收，產出成系列的商業視覺物料</div>
+      </button>
+      <button type="button" class="map-item" data-go="7" data-anim>
+        <div class="map-item-top"><span class="tag">04 · Certification</span><span class="hrs">依需求；iPAS 30h · 3 門課</span></div>
+        <div class="name">AI 認證輔導</div>
+        <div class="desc">針對國際、國家級與教育類 AI 認證設計考點解析、模擬題演練與實務應用複習</div>
+      </button>
+      <button type="button" class="map-item" data-go="8" data-anim>
+        <div class="map-item-top"><span class="tag">05 · Digital Marketing</span><span class="hrs">21–115h · 5 門課</span></div>
+        <div class="name">數位行銷 × 網站數據</div>
+        <div class="desc">從消費者心理、SEO 流量布局到 GA4／GTM 埋碼追蹤與廣告報表，建立完整數據閉環</div>
+      </button>
+      <button type="button" class="map-item" data-go="9" data-anim>
+        <div class="map-item-top"><span class="tag">06 · Automation</span><span class="hrs">依需求 · 3 門課</span></div>
+        <div class="name">自動化工作流</div>
+        <div class="desc">免寫程式串接雲端表單、通知與本機 AI 文件處理，把重複手動作業改成自動執行</div>
+      </button>
+      <button type="button" class="map-item" data-go="10" data-anim>
+        <div class="map-item-top"><span class="tag">07 · UI/UX &amp; Adobe</span><span class="hrs">依需求 · 6 門課</span></div>
+        <div class="name">UI/UX、網頁前端與平面設計軟體（含認證）</div>
+        <div class="desc">涵蓋 Figma 介面原型、響應式網頁切版、Photoshop／Illustrator 等平面與影音軟體實務、Canva 短片與 Adobe 認證</div>
+      </button>
+      <button type="button" class="map-item" data-go="11" data-anim>
+        <div class="map-item-top"><span class="tag">08 · Career</span><span class="hrs">8h · 2 門課</span></div>
+        <div class="name">職涯發展</div>
+        <div class="desc">結合市場趨勢分析與人格特質工具，盤點自身籌碼，做出留任、內轉或轉職的行動決策</div>
+      </button>
     </div>
   </div>
   <div class="foot">
-    <div>六個方向各成一頁</div>
+    <div>點擊任一方向卡片直達詳細課程頁</div>
     <div>Page 02 · Map</div>
   </div>
 </section>
 
-<!-- =============== Page 3 · 學習路徑（Learning Path）=============== -->
+<!-- =============== Page 03 · 學習路徑（Learning Path） =============== -->
 <section class="slide dark">
   <div class="chrome">
     <div>Learning Path · 學習路徑</div>
-    <div>03 / 12</div>
+    <div>03 / 17</div>
   </div>
-  <div class="frame" style="padding-top:2vh">
-    <div class="kicker" data-anim>Learning Path · 一條路，四個階段</div>
-    <h2 class="h-xl" style="font-size:clamp(30px,5vw,80px)" data-anim>從入門到協思 · 一條路徑</h2>
-    <p class="lead" style="margin-top:1.2vh; margin-bottom:1.4vh; max-width:min(880px,92vw)" data-anim>
-      四個程度不是並列選項，而是一條路。每階都承接上一階的成果——先對照「門檻」找到你現在的位置，再順著箭頭看下一步往哪走。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Learning Path · 一條路，四個階段</div>
+      <h2 class="h-xl" style="font-size:clamp(28px,4.6vw,74px)" data-anim>從入門到協思 · 一條路徑</h2>
+      <p class="lead" data-anim>
+        四個程度不是並列選項，而是一條路。每階都承接上一階的成果——先對照「門檻」找到現在的位置，再順著箭頭看下一步往哪走。
+      </p>
+    </div>
 
     <div class="roadmap">
       <div class="roadmap-stage" data-anim>
@@ -462,7 +526,7 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
           <div class="r-text r-outcome">一套能長期演進的 AI 協作系統。</div>
         </div>
         <div class="r-seg r-next">
-          <div class="r-text">→ 進入認證、商業圖像、數位行銷、自動化等專門方向持續深化。</div>
+          <div class="r-text">→ 進入認證、商業圖像、數位行銷、自動化或 UI/UX 等專門方向持續深化。</div>
         </div>
       </div>
     </div>
@@ -473,319 +537,564 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
   </div>
 </section>
 
-<!-- =============== Page 4 · 生成式 AI · 通用 =============== -->
+<!-- =============== Page 04 · 生成式 AI · 通用（上：情境入門 7 門） =============== -->
 <section class="slide light">
   <div class="chrome">
-    <div>GenAI · General · 通用方向</div>
-    <div>04 / 12</div>
+    <div>GenAI · General · 通用方向（上）</div>
+    <div>04 / 17</div>
   </div>
-  <div class="frame" style="padding-top:2vh">
-    <div class="kicker" data-anim>Direction 01 · GenAI General · 子路徑</div>
-    <h2 class="h-xl" style="font-size:clamp(28px,4.3vw,66px)" data-anim>生成式 AI · 通用</h2>
-    <p class="lead" style="margin-top:1vh; margin-bottom:1.2vh; max-width:min(900px,92vw); font-size:clamp(15px,1.5vw,23px)" data-anim>
-      七門課不是並列選項，而是一條路：先依開課對象，從入門層四個入口選一個切入；四條入口都匯流進系統層，再沿系統 → 進階 → 完整往上走。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 01 · GenAI General · 情境入門（7 / 11 門 · 2–8h）</div>
+      <h2 class="h-xl" style="font-size:clamp(26px,4vw,60px)" data-anim>生成式 AI · 通用｜情境入門</h2>
+      <div class="dir-tags" data-anim>Prompt 工程 · Gemini / Notebook · 跨部門實戰 · 零基礎友善</div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:1.3vh;max-width:min(1300px,96vw);width:100%">
+      <div class="course-grid-4">
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">2h</span><span class="c-aud">行政、總務、助理、幕僚</span></div>
+          <div class="c-name">行政 AI 虛擬助理實戰</div>
+          <div class="c-desc">用 Gemini Gem 搭配 Gemini Notebook 建立單位規範知識庫，做到一句話派工與文件回流。</div>
+        </div>
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">3h</span><span class="c-aud">一人創業者、小型團隊</span></div>
+          <div class="c-name">創業 AI 實戰</div>
+          <div class="c-desc">用手機免費版起步，學會文案、行銷發想與日常庶務協作，帶走 30+ 則 Prompt 範本。</div>
+        </div>
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">3h</span><span class="c-aud">會計、財務、一般辦公</span></div>
+          <div class="c-name">Codex 基礎使用：辦公與財會的 AI 工作助理</div>
+          <div class="c-desc">免寫程式操作桌面版 AI 助理，批次整理報表、檔案與重複性財會文書作業。</div>
+        </div>
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">6h</span><span class="c-aud">上班族</span></div>
+          <div class="c-name">辦公室 AI 工具實務應用</div>
+          <div class="c-desc">零程式上手日常 AI 協作，加速撰寫週報、會議紀錄、Email 與簡報大綱。</div>
+        </div>
+      </div>
+
+      <div class="course-grid-3">
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">6h</span><span class="c-aud">職能混合班</span></div>
+          <div class="c-name">辦公室 AI 工具案例應用（業務／財務／電商／行政）</div>
+          <div class="c-desc">以四大部門真實資料集演練，帶走 56 套跨職能提示詞與實戰工作模板。</div>
+        </div>
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">6h</span><span class="c-aud">公部門、通用職場</span></div>
+          <div class="c-name">從「問 AI」到「交辦 AI」</div>
+          <div class="c-desc">零英文術語建立結構化任務交辦框架，把模糊需求拆成穩定可驗收的 AI 產出。</div>
+        </div>
+        <div class="course-card" data-anim>
+          <div class="c-top"><span class="c-hrs">8h</span><span class="c-aud">財務、業務、電商、倉儲、採購</span></div>
+          <div class="c-name">Gemini × Gemini Notebook 跨部門 AI 工作坊</div>
+          <div class="c-desc">以 5 部門真實 SOP 與月報演練「查規定、整數字、溯來源、寫通知」雙工具協作。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>依單位角色挑選 2–8 小時情境入口</div>
+    <div>Page 04 · GenAI General (1/2)</div>
+  </div>
+</section>
+
+<!-- =============== Page 05 · 生成式 AI · 通用（下：系統進階 4 門） =============== -->
+<section class="slide dark">
+  <div class="chrome">
+    <div>GenAI · General · 通用方向（下）</div>
+    <div>05 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 01 · GenAI General · 系統進階路徑（4 / 11 門 · 12–140h）</div>
+      <h2 class="h-xl" style="font-size:clamp(26px,4vw,60px)" data-anim>生成式 AI · 通用｜系統進階路徑</h2>
+      <p class="lead" data-anim>
+        從零基礎建立日常習慣，一路銜接六大模組體系、全面工作流導入與完整職訓專班。
+      </p>
+    </div>
 
     <div class="subpath">
       <div class="sp-band" data-anim>
-        <div class="sp-band-label">入門層 · L1 · 依開課對象選一個入口（四選一）</div>
+        <div class="sp-band-label">L1 → L4 進階階梯 · 入門即戰力 → 實務全攻略 → 工作應用班 → 職訓實務應用班</div>
         <div class="sp-row">
           <div class="sp-card">
-            <div class="sp-tag">入口 A · 創業者 / 一人團隊</div>
-            <div class="sp-name">創業 AI 實戰</div>
-            <div class="sp-desc">手機免費版起步，30+ 則 Prompt 範本帶回家。</div>
+            <div class="sp-tag">12h · L1–L2 · 零基礎成人</div>
+            <div class="sp-name">AI 入門即戰力：零基礎的 AI 入門應用</div>
+            <div class="sp-desc">跨平台 LLM 操作基礎、結構化提問與 Gemini Notebook 個人知識整理，建立日常使用習慣。</div>
+            <div class="sp-link">→ 建立提問與知識整理底盤</div>
           </div>
+          <div class="sp-arrow">→</div>
           <div class="sp-card">
-            <div class="sp-tag">入口 B · 上班族</div>
-            <div class="sp-name">辦公室 AI 工具實務應用</div>
-            <div class="sp-desc">不寫程式入門，週報、Email、簡報大綱三大文件加速。</div>
-          </div>
-          <div class="sp-card">
-            <div class="sp-tag">入口 C · 公部門 / 通用職場</div>
-            <div class="sp-name">從「問 AI」到「交辦 AI」</div>
-            <div class="sp-desc">結構化 AI 交辦框架，零英文術語，通用任何行業情境。</div>
-          </div>
-          <div class="sp-card">
-            <div class="sp-tag">入口 D · 職能混合班</div>
-            <div class="sp-name">辦公室 AI 工具案例應用</div>
-            <div class="sp-desc">6h 客製版，業務／財務／電商／行政 4 大部門實戰案例，56 套提示詞與 sample dataset 全部帶走。</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="sp-merge" data-anim>四條入口都帶走一套個人 Prompt 範本庫，匯流進系統層</div>
-
-      <div class="sp-band" data-anim>
-        <div class="sp-band-label">沿路徑往上 · 系統 → 進階 → 完整</div>
-        <div class="sp-row">
-          <div class="sp-card">
-            <div class="sp-tag">系統層 · L2–L3 · 六大模組</div>
+            <div class="sp-tag">18h · L2–L3 · 非技術職場工作者</div>
             <div class="sp-name">AI 實務全攻略</div>
-            <div class="sp-desc">非技術職場系統性學 AI：文書、知識管理、零代碼工具開發等六大模組，把零散技巧整合成體系。</div>
-            <div class="sp-link">→ 帶著六大模組能力，進入進階層全面導入。</div>
+            <div class="sp-desc">六大模組系統整合文書處理、知識管理、視覺輔助與零代碼小工具開發。</div>
+            <div class="sp-link">→ 整合跨場景實務能力</div>
           </div>
           <div class="sp-arrow">→</div>
           <div class="sp-card">
-            <div class="sp-tag">進階層 · L3 · 工作流導入</div>
+            <div class="sp-tag">36h · L3 · 零基礎上班族</div>
             <div class="sp-name">生成式 AI 工作應用班</div>
-            <div class="sp-desc">上班族濃縮版，全面導入 AI 工作流，全程零代碼，把 AI 變成每日工作的一部分。</div>
-            <div class="sp-link">→ 帶著跑得動的工作流，進入完整層補開發實務。</div>
+            <div class="sp-desc">140 小時職訓濃縮版，全程零代碼把 AI 全面導入文書、簡報、資料與日常流程。</div>
+            <div class="sp-link">→ 零代碼全面導入工作流</div>
           </div>
           <div class="sp-arrow">→</div>
           <div class="sp-card">
-            <div class="sp-tag">完整層 · L4 · 完整職訓</div>
+            <div class="sp-tag">140h · L4 · 職訓學員</div>
             <div class="sp-name">生成式 AI 職訓實務應用班</div>
-            <div class="sp-desc">完整職訓，補上 API 整合、自動化串接、版本管理、部署等進階開發實務。</div>
-            <div class="sp-link">→ 結業後對接應用程式設計、自動化等專門方向。</div>
+            <div class="sp-desc">從零基礎到進階實務，涵蓋 AI 工作流、API 串接、自動化整合、版本管理與專題部署。</div>
+            <div class="sp-link">→ 對接應用開發與自動化</div>
           </div>
         </div>
       </div>
     </div>
   </div>
   <div class="foot">
-    <div>七門課排成一條路：入門 → 系統 → 進階 → 完整</div>
-    <div>Page 04 · GenAI General</div>
+    <div>完整銜接 12h 至 140h 培訓深度</div>
+    <div>Page 05 · GenAI General (2/2)</div>
   </div>
 </section>
 
-<!-- =============== Page 5 · 生成式 AI · 應用程式設計 =============== -->
-<section class="slide dark">
+<!-- =============== Page 06 · 生成式 AI · 應用程式設計 =============== -->
+<section class="slide light">
   <div class="chrome">
     <div>GenAI · App Building · 應用程式設計</div>
-    <div>05 / 12</div>
+    <div>06 / 17</div>
   </div>
-  <div class="frame" style="padding-top:5vh">
-    <div class="kicker" data-anim>Direction 02 · GenAI App Building</div>
-    <h2 class="h-xl" data-anim>生成式 AI · 應用程式設計</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:5vh; max-width:min(800px,92vw)" data-anim>
-      不寫一行程式碼，用 AI 從文字直接生成可運行的網頁應用。<br>
-      讓非技術職員也能做出解決工作痛點的小工具。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 02 · GenAI App Building · 1 門課 · 6–15h</div>
+      <h2 class="h-xl" data-anim>生成式 AI · 應用程式設計</h2>
+      <p class="lead" data-anim>
+        不寫一行程式碼，靠提示詞用 AI 做出報價試算、查檢表等可分享的網頁小工具。
+      </p>
+      <div class="dir-tags" data-anim>Gemini · AI Studio · 零代碼開發 · 網頁小工具上架</div>
+    </div>
 
-    <div class="feature-card" data-anim style="max-width:min(900px,94vw)">
-      <div class="tag" style="font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.22em;text-transform:uppercase;opacity:.55">Course</div>
-      <div class="name">零代碼 AI 實戰課</div>
-      <div class="desc">每一單元帶走一個能解決工作痛點的小工具——倒數計時器、報價試算器、查檢表、KPI 追蹤牆。學員不寫一行程式碼，靠精準提示詞讓 AI 產出可分享的網頁應用。</div>
+    <div class="feature-card" data-anim style="margin-top:2vh">
+      <div class="tag">6–15h · 非技術職員</div>
+      <div class="name">Gemini 零代碼 AI 實戰</div>
+      <div class="desc">每單元產出一個解決痛點的網頁工具（倒數計時器、報價試算、查檢表、KPI 追蹤牆）並實際部署。讓沒有工程背景的同仁也能用文字需求驅動應用生成與發布。</div>
+      <div class="tools">交付產出：可分享網址的互動式網頁小工具</div>
     </div>
   </div>
   <div class="foot">
-    <div>不寫程式做出可運行工具</div>
-    <div>Page 04 · GenAI App Building</div>
+    <div>不寫程式做出可部署的網頁工具</div>
+    <div>Page 06 · GenAI App Building</div>
   </div>
 </section>
 
-<!-- =============== Page 6 · 生成式 AI · 商業圖像生成 =============== -->
-<section class="slide light">
+<!-- =============== Page 07 · 生成式 AI · 商業圖像 =============== -->
+<section class="slide dark">
   <div class="chrome">
     <div>GenAI · Imagery · 商業圖像</div>
-    <div>06 / 12</div>
+    <div>07 / 17</div>
   </div>
-  <div class="frame" style="padding-top:5vh">
-    <div class="kicker" data-anim>Direction 03 · GenAI Imagery</div>
-    <h2 class="h-xl" data-anim>生成式 AI · 商業圖像生成</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:5vh; max-width:min(800px,92vw)" data-anim>
-      建立 AI 設計流水線思維。不需要專業設計軟體背景。<br>
-      學的是怎麼下對需求、驗收 AI 產出、滾出可繼承的視覺骨架。
-    </p>
-
-    <div class="feature-card" data-anim style="max-width:min(900px,94vw)">
-      <div class="tag" style="font-family:var(--mono);font-size:max(11px,.85vw);letter-spacing:.22em;text-transform:uppercase;opacity:.55">Course</div>
-      <div class="name">商業用圖片生成</div>
-      <div class="desc">非設計科班、不需要專業設計軟體背景。學會把自己定位成「AI 設計流水線的產品經理」——讓 AI 做設計，你做需求判定、結構驗收、系列把關。產出粉專封面、活動視覺、簡報背景、產品圖庫等成系列商業物料。</div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 03 · GenAI Imagery · 3 門課 · 2–12h</div>
+      <h2 class="h-xl" data-anim>生成式 AI · 商業圖像</h2>
+      <p class="lead" data-anim>
+        無需專業設計軟體背景，學會下需求、控風格與驗收，產出成系列的商業視覺物料。
+      </p>
+      <div class="dir-tags" data-anim>商業視覺 · 風格一致 · 設計完稿 · LINE 貼圖</div>
     </div>
-  </div>
-  <div class="foot">
-    <div>設計流水線 PM 思維</div>
-    <div>Page 05 · GenAI Imagery</div>
-  </div>
-</section>
 
-<!-- =============== Page 7 · AI 認證輔導 =============== -->
-<section class="slide dark">
-  <div class="chrome">
-    <div>Certification · AI 認證</div>
-    <div>07 / 12</div>
-  </div>
-  <div class="frame" style="padding-top:4vh">
-    <div class="kicker" data-anim>Direction 04 · Certification</div>
-    <h2 class="h-xl" data-anim>AI 認證輔導</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:4vh; max-width:min(800px,92vw)" data-anim>
-      為學校、企業 HR、職訓單位提供認證準備班。<br>
-      可依需求調整為一日衝刺、三日密集或週末班。
-    </p>
-
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3vh 4vw; max-width:min(1100px,96vw)">
-      <div class="course-line" data-anim style="border-top-width:2px">
-        <div class="tag">國際認證 · Certiport</div>
-        <div class="name">CCS GenAI Foundations 認證研習</div>
-        <div class="desc">通用 AI 知識認證。含 80 題模擬考、6 種提示詞技巧 + 4 個情境練習。考完還能用回工作。</div>
+    <div class="course-grid-3" style="margin-top:1.5vh">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">2h · 工作坊</span><span class="c-aud">小公司行銷、自媒體</span></div>
+        <div class="c-name">從 AI 生圖到設計完稿（工作坊）</div>
+        <div class="c-desc">快速掌握生圖指令、畫面修正與文字排版整合，把 AI 生成圖變成可直接發布的完稿。</div>
       </div>
-      <div class="course-line" data-anim style="border-top-width:2px">
-        <div class="tag">國家級 · 經濟部 + 工研院</div>
-        <div class="name">iPAS AI 應用規劃師初級認證研習</div>
-        <div class="desc">經濟部 AI 認證。0 基礎友善，行銷／業務／HR／企劃／客服／營運皆適用。</div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">8h</span><span class="c-aud">小公司行銷、老闆、自媒體</span></div>
+        <div class="c-name">商業用圖片生成</div>
+        <div class="c-desc">建立 AI 設計流水線 PM 思維，穩定產出粉專封面、活動視覺、簡報背景與產品圖庫。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">12h</span><span class="c-aud">個人創作者、零繪圖基礎</span></div>
+        <div class="c-name">AI 自製 LINE 貼圖</div>
+        <div class="c-desc">全免費工具完成角色一致性設定、表情動作產圖、去背裁切與 LINE 貼圖上架規格。</div>
       </div>
     </div>
   </div>
   <div class="foot">
-    <div>認證對象 · 學校 · 職訓 · 企業</div>
-    <div>Page 06 · Certification</div>
+    <div>AI 設計流水線 PM 思維 · 成系列產出</div>
+    <div>Page 07 · GenAI Imagery</div>
   </div>
 </section>
 
-<!-- =============== Page 8 · 數位行銷 × 網站數據 =============== -->
+<!-- =============== Page 08 · AI 認證輔導 =============== -->
 <section class="slide light">
   <div class="chrome">
-    <div>Digital Marketing · 數位行銷</div>
-    <div>08 / 12</div>
+    <div>Certification · AI 認證輔導</div>
+    <div>08 / 17</div>
   </div>
-  <div class="frame" style="padding-top:4vh">
-    <div class="kicker" data-anim>Direction 05 · Digital Marketing</div>
-    <h2 class="h-xl" data-anim>數位行銷 × 網站數據</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:4vh; max-width:min(800px,92vw)" data-anim>
-      從消費者心理到數據閉環的完整體系。<br>
-      可整段交付，也可拆模組為 1–2 日專題工作坊。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 04 · Certification · 3 門課 · 依需求；iPAS 30h</div>
+      <h2 class="h-xl" data-anim>AI 認證輔導</h2>
+      <p class="lead" data-anim>
+        針對國際、國家級與教育類 AI 認證設計考點解析、模擬題演練與實務應用複習。
+      </p>
+      <div class="dir-tags" data-anim>CCS 國際認證 · iPAS 國家認證 · Gemini 教育認證 · 考前衝刺</div>
+    </div>
 
-    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:0 4vw; max-width:min(1100px,96vw)">
-      <div class="course-line" data-anim>
-        <div class="tag">完整體系</div>
-        <div class="name">數位行銷人才培訓</div>
-        <div class="desc">10 模組整合：消費者心理 → SEO → GA4 → GTM → 廣告 → Email → AI 行銷的完整資料閉環。</div>
+    <div class="course-grid-3" style="margin-top:1.5vh">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求 · Certiport</span><span class="c-aud">學校、企業 HR、職訓單位</span></div>
+        <div class="c-name">CCS GenAI Foundations 認證研習</div>
+        <div class="c-desc">Certiport 通用 AI 知識認證重點整理，搭配 80 題模擬測驗、6 種提示詞技巧與 4 個情境演練。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">學期路線 · 上學期</div>
-        <div class="name">數位行銷實務｜SEO × GA4</div>
-        <div class="desc">從搜尋意圖、關鍵字研究、SEO 商業模式定位，到 GA4 五大區塊與本地站建置。</div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">30h · 經濟部國家級</span><span class="c-aud">學校、企業 HR、職訓單位</span></div>
+        <div class="c-name">iPAS AI 應用規劃師初級認證研習</div>
+        <div class="c-desc">經濟部國家級認證零基礎考前準備，系統梳理 AI 基礎概念、法規倫理與企業導入應用題型。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">學期路線 · 下學期</div>
-        <div class="name">數位行銷實務 II｜GTM × 廣告科技 × 資料交付</div>
-        <div class="desc">深入 GTM 埋碼、Meta／Google／LINE／TikTok 廣告追蹤、Consent Mode、Ecommerce、Looker Studio 交付。</div>
-      </div>
-      <div class="course-line" data-anim>
-        <div class="tag">單點專題</div>
-        <div class="name">GTM 實務演練</div>
-        <div class="desc">1–2 日工作坊：代碼／觸發條件／變數、表單追蹤、捲動深度、轉換追蹤實作。</div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求 · Google</span><span class="c-aud">學校教職員、學生</span></div>
+        <div class="c-name">Gemini 教育認證研習</div>
+        <div class="c-desc">解析 Google Gemini 教育認證考點，結合備課、教學互動與行政效率實務操作。</div>
       </div>
     </div>
   </div>
   <div class="foot">
-    <div>整段或單點皆可</div>
-    <div>Page 07 · Digital Marketing</div>
+    <div>國際認證 × 國家認證 × 教育認證</div>
+    <div>Page 08 · Certification</div>
   </div>
 </section>
 
-<!-- =============== Page 9 · 自動化工作流 =============== -->
+<!-- =============== Page 09 · 數位行銷 × 網站數據 =============== -->
 <section class="slide dark">
   <div class="chrome">
-    <div>Automation · 自動化工作流</div>
-    <div>09 / 12</div>
+    <div>Digital Marketing · 數位行銷</div>
+    <div>09 / 17</div>
   </div>
-  <div class="frame" style="padding-top:4vh">
-    <div class="kicker" data-anim>Direction 06 · Automation</div>
-    <h2 class="h-xl" data-anim>自動化工作流</h2>
-    <p class="lead" style="margin-top:2vh; margin-bottom:4vh; max-width:min(800px,92vw)" data-anim>
-      從視覺化雲端自動化入門，到本機自動化處理大量資料與 AI 整合。<br>
-      兩個階段對應不同需求與技術深度。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 05 · Digital Marketing · 5 門課 · 21–115h</div>
+      <h2 class="h-xl" data-anim>數位行銷 × 網站數據</h2>
+      <p class="lead" data-anim>
+        從消費者心理、SEO 流量布局到 GA4／GTM 埋碼追蹤與廣告報表，建立完整數據閉環。
+      </p>
+      <div class="dir-tags" data-anim>SEO · GA4 · GTM 埋碼 · 廣告追蹤 · Looker Studio</div>
+    </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3vh 4vw; max-width:min(1100px,96vw)">
-      <div class="course-line" data-anim style="border-top-width:2px">
-        <div class="tag">入門 · 雲端視覺化</div>
-        <div class="name">Make 自動化流程</div>
-        <div class="desc">從零學會視覺化自動化設計：節點串接、條件分支、SaaS 工具整合。免寫程式上手日常自動化，把繁瑣手動流程改成觸發式自動跑。</div>
+    <div class="course-grid-3">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">115h</span><span class="c-aud">產業新尖兵學員</span></div>
+        <div class="c-name">數位內容與成長行銷人才培訓</div>
+        <div class="c-desc">完整培訓內容企劃、SEO、網站數據追蹤、廣告投放與成長優化，打造可落地的行銷實戰能力。</div>
       </div>
-      <div class="course-line" data-anim style="border-top-width:2px">
-        <div class="tag">進階 · 本機 + AI 整合</div>
-        <div class="name">AI 資料工廠 — 大規模文件處理實戰</div>
-        <div class="desc">用本機自動化平台（容器部署）突破雲端 ops 上限與本機檔案存取限制。整合 AI 處理大量文件，產出可立即套用的雲地協作自動化系統。</div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">70h</span><span class="c-aud">職訓學員</span></div>
+        <div class="c-name">數位行銷人才培訓</div>
+        <div class="c-desc">10 大模組串起消費者心理、SEO、GA4、GTM、數位廣告、Email 與 AI 行銷的完整閉環。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">30h</span><span class="c-aud">大學生、行銷人員</span></div>
+        <div class="c-name">數位行銷實務｜SEO × GA4</div>
+        <div class="c-desc">搜尋意圖分析、關鍵字研究與 SEO 內容策略，搭配 GA4 五大報表判讀與網站實作。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">30h</span><span class="c-aud">大學生、行銷人員</span></div>
+        <div class="c-name">數位行銷實務 II｜GTM × 廣告科技</div>
+        <div class="c-desc">GTM 埋碼架構、Meta／Google／LINE／TikTok 轉換追蹤、Consent Mode、電商事件與 Looker Studio 報表。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">21h</span><span class="c-aud">行銷人員</span></div>
+        <div class="c-name">GTM 實務演練</div>
+        <div class="c-desc">密集實作代碼、觸發條件與變數設定，完成按鈕點擊、外部連結、表單送出與捲動深度追蹤。</div>
       </div>
     </div>
   </div>
   <div class="foot">
-    <div>從入門視覺化到進階本機部署</div>
-    <div>Page 09 · Automation</div>
+    <div>完整培訓體系 · 學期雙段 · 單點實務演練</div>
+    <div>Page 09 · Digital Marketing</div>
   </div>
 </section>
 
-<!-- =============== Page 10 · 開課實績 =============== -->
-<section class="slide hero light">
+<!-- =============== Page 10 · 自動化工作流 =============== -->
+<section class="slide light">
   <div class="chrome">
-    <div>Track Record · 開課實績</div>
-    <div>10 / 12</div>
+    <div>Automation · 自動化工作流</div>
+    <div>10 / 17</div>
   </div>
-  <div class="frame" style="padding-top:2vh">
-    <div class="kicker" data-anim>Track Record · 截至 2026.05</div>
-    <h2 class="h-xl" style="font-size:clamp(32px,5.4vw,86px)" data-anim>開課實績</h2>
-    <p class="lead" style="margin-top:1.4vh; margin-bottom:2.4vh; max-width:min(720px,92vw)" data-anim>
-      已合作對象與曾開設的課程 · 概略條列。
-    </p>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 06 · Automation · 3 門課 · 依需求</div>
+      <h2 class="h-xl" data-anim>自動化工作流</h2>
+      <p class="lead" data-anim>
+        免寫程式串接雲端表單、通知與本機 AI 文件處理，把重複手動作業改成自動執行。
+      </p>
+      <div class="dir-tags" data-anim>Make · n8n · Webhook / API · AI 資料處理</div>
+    </div>
 
-    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:0 4vw; max-width:min(1100px,96vw)">
-      <div class="course-line" data-anim>
-        <div class="tag">Higher Ed</div>
-        <div class="name">淡江大學</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>CCS GenAI Foundations 認證研習</div>
-          <div>Gen AI 相關課程（推廣教育部）</div>
-          <div>SEO / GA4 / GTM 相關課程（推廣教育部）</div>
-        </div>
+    <div class="course-grid-3" style="margin-top:1.5vh">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">行政、營運、行銷團隊</span></div>
+        <div class="c-name">Make 雲端自動化</div>
+        <div class="c-desc">視覺化節點設計、條件分支與常用 SaaS 串接，零程式建立跨工具自動通知與資料同步。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">Higher Ed</div>
-        <div class="name">台北商業大學</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>數位行銷實務｜SEO × GA4</div>
-          <div>數位行銷實務 II｜GTM × 廣告科技 × 資料交付</div>
-        </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">9.5h</span><span class="c-aud">行政、營運、行銷團隊</span></div>
+        <div class="c-name">n8n 自動化實戰</div>
+        <div class="c-desc">本機容器部署突破雲端次數上限，串接 Telegram／AI 節點打造大批文件自動處理流程。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">Government</div>
-        <div class="name">經濟部相關職訓</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>iPAS AI 應用規劃師初級認證研習</div>
-        </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">12h</span><span class="c-aud">行政、營運、行銷、專案團隊</span></div>
+        <div class="c-name">個人自動化工作流：Make × n8n 雲地協作實戰</div>
+        <div class="c-desc">先用 Make 建立雲端觸發流程，再銜接 n8n 本機 AI 處理，打造低成本的雲地混合自動化系統。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">Public Sector</div>
-        <div class="name">水利署</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>從「問 AI」到「交辦 AI」公部門交辦框架</div>
-        </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>雲端觸發 × 本機部署 · 雲地混合自動化</div>
+    <div>Page 10 · Automation</div>
+  </div>
+</section>
+
+<!-- =============== Page 11 · UI/UX、網頁前端與平面設計軟體（含認證） =============== -->
+<section class="slide dark">
+  <div class="chrome">
+    <div>UI/UX &amp; Adobe Design · 設計與前端</div>
+    <div>11 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 07 · UI/UX, Web &amp; Graphic Design · 6 門課 · 依需求</div>
+      <h2 class="h-xl" style="font-size:clamp(24px,3.6vw,54px)" data-anim>UI/UX、網頁前端與平面設計軟體（含認證）</h2>
+      <div class="dir-tags" data-anim>Figma · HTML/CSS · Photoshop / Illustrator / InDesign · Adobe ACP 認證 · Canva 影音</div>
+    </div>
+
+    <div class="course-grid-3">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">職訓專班、設計入門者</span></div>
+        <div class="c-name">UI/UX 設計師（Figma）</div>
+        <div class="c-desc">零基礎用 Figma 完成 App／網頁設計：色彩字型、格線、Auto Layout、元件庫、互動原型、易用性測試與交付打包。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">Vocational</div>
-        <div class="name">職訓中心 · 職前班</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>生成式 AI 職訓實務應用班</div>
-          <div>數位行銷人才培訓</div>
-        </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">學校、設計入門者</span></div>
+        <div class="c-name">網頁前端設計與 UI/UX 實務</div>
+        <div class="c-desc">從介面規劃、資訊架構到 HTML／CSS 切版實作，完成符合手機與桌機閱讀的響應式網頁。</div>
       </div>
-      <div class="course-line" data-anim>
-        <div class="tag">Corporate</div>
-        <div class="name">企業內訓</div>
-        <div class="level-courses" style="margin-top:.4vh">
-          <div>辦公室 AI 工具實務應用</div>
-          <div>零代碼 AI 實戰課</div>
-          <div>GTM 實務演練（多場）</div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">學校、設計相關人員</span></div>
+        <div class="c-name">Certiport ACP 認證：Illustrator、Photoshop、InDesign、Premiere Pro、After Effects</div>
+        <div class="c-desc">對應 Adobe 官方考試目標，透過實務操作與題型演練輔導考取平面與影音國際證照。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">學校、設計入門者</span></div>
+        <div class="c-name">商業視覺與平面設計實務</div>
+        <div class="c-desc">學會版面編排、字體層次、影像合成與印刷完稿規格，獨立產出活動海報與宣傳 DM。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">依需求</span><span class="c-aud">學校、小品牌、自媒體</span></div>
+        <div class="c-name">品牌識別與社群視覺設計</div>
+        <div class="c-desc">建立品牌色彩與字型規範，延伸製作風格一致的社群貼文、封面與活動系列視覺。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">5h</span><span class="c-aud">學校教師、影音零基礎</span></div>
+        <div class="c-name">Canva 教學短片入門：從教材到學生作品</div>
+        <div class="c-desc">零影音基礎上手實拍剪輯、講解配音、字幕製作到設計學生短片專題任務。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>從介面原型、響應式切版到 Adobe 全系列平面與影音實務</div>
+    <div>Page 11 · UI/UX &amp; Adobe</div>
+  </div>
+</section>
+
+<!-- =============== Page 12 · 職涯發展 =============== -->
+<section class="slide light">
+  <div class="chrome">
+    <div>Career Development · 職涯發展</div>
+    <div>12 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Direction 08 · Career · 2 門課 · 8h</div>
+      <h2 class="h-xl" data-anim>職涯發展</h2>
+      <p class="lead" data-anim>
+        結合市場趨勢分析與人格特質工具，盤點自身籌碼，做出留任、內轉或轉職的行動決策。
+      </p>
+      <div class="dir-tags" data-anim>職涯定位 · 市場趨勢 · PDP × MBTI · 履歷面試實戰</div>
+    </div>
+
+    <div class="course-grid-2" style="margin-top:1.5vh">
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">8h</span><span class="c-aud">有工作經驗、想轉職的工作者</span></div>
+        <div class="c-name">8 小時轉職實戰：市場趨勢 × 就業準備 × 轉職技巧</div>
+        <div class="c-desc">盤點核心能力與產業趨勢，搭配 PDP×MBTI 雙測定位，完成履歷改寫、目標篩選與面試策略。</div>
+      </div>
+      <div class="course-card" data-anim>
+        <div class="c-top"><span class="c-hrs">8h</span><span class="c-aud">工作 3–10 年的在職者</span></div>
+        <div class="c-name">留任、內轉、轉職：8 小時職涯定位實戰</div>
+        <div class="c-desc">透過雙測工具與四套評估框架釐清職涯選項，制定留任談判、內部轉調或外部驗證的具體行動。</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>雙測定位 × 評估框架 · 可執行的職涯決策</div>
+    <div>Page 12 · Career</div>
+  </div>
+</section>
+
+<!-- =============== Page 13 · 合作過的單位（Track Record） =============== -->
+<section class="slide hero dark">
+  <div class="chrome">
+    <div>Track Record · 合作單位</div>
+    <div>13 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Track Record · 合作過的單位</div>
+      <h2 class="h-xl" style="font-size:clamp(28px,4.6vw,74px)" data-anim>合作過的單位</h2>
+      <p class="lead" data-anim>
+        授課對象涵蓋大學院校、推廣教育與職訓機構、政府機關、法人協會及企業團隊。
+      </p>
+    </div>
+
+    <div class="partner-grid">
+      <div class="partner-box" data-anim>
+        <div class="p-tag">Higher Education</div>
+        <div class="p-type">大學院校</div>
+        <div class="p-names">淡江大學、淡江大學職涯輔導組、臺北商業大學、逢甲大學、聖約翰科技大學、宏國德霖科技大學</div>
+      </div>
+      <div class="partner-box" data-anim>
+        <div class="p-tag">Extension &amp; Vocational</div>
+        <div class="p-type">推廣教育與職訓</div>
+        <div class="p-names">淡江大學推廣教育部、東吳大學推廣教育部、健行科技大學推廣教育中心、健行科技大學（勞動部就業技能專班）、中華工商研究院、職訓中心職前班</div>
+      </div>
+      <div class="partner-box" data-anim>
+        <div class="p-tag">Government</div>
+        <div class="p-type">政府機關</div>
+        <div class="p-names">外交部、勞動部、經濟部相關職訓、水利署、新竹市政府產業發展處、臺北市銀髮職務新創中心、臺北青年職涯發展中心</div>
+      </div>
+      <div class="partner-box" data-anim>
+        <div class="p-tag">Institutes &amp; Associations</div>
+        <div class="p-type">法人與協會</div>
+        <div class="p-names">外貿協會、電信技術中心、中衛發展中心、中華民國管理科學學會</div>
+      </div>
+    </div>
+
+    <p class="partner-note" data-anim>另有多家企業內訓，客戶不具名列出。</p>
+  </div>
+  <div class="foot">
+    <div>累積合作紀錄 · 依對象與時數客製</div>
+    <div>Page 13 · Partners</div>
+  </div>
+</section>
+
+<!-- =============== Page 14 · 講師與專業證照（About） =============== -->
+<section class="slide light">
+  <div class="chrome">
+    <div>About · 講師與專業證照</div>
+    <div>14 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>About · Instructor &amp; Certifications</div>
+      <h2 class="h-xl" style="font-size:clamp(28px,4.4vw,68px)" data-anim>白辰幃 · 弄一下工作室</h2>
+    </div>
+
+    <div class="about-split">
+      <div class="bio-col" data-anim>
+        <h3>講師簡介 · 15+ 年授課資歷</h3>
+        <p>白辰幃，弄一下工作室創辦人暨講師，累積 15 年以上授課資歷，授課對象涵蓋企業、大學、政府機關與法人。淡江大學資訊與圖書館學系畢業，具備視覺設計、前端介面與資料分析的業界實務背景。</p>
+        <p>擅長把設計、數據與生成式 AI 串成能落地的工作流程，教學範圍涵蓋 AI 工具與自動化、UI/UX 設計、Adobe 設計軟體與數位行銷。課程從需求拆解開始，以實務案例帶學員做出成果；課程大綱、講義與網頁教材都由講師親自設計。</p>
+        <p>曾於臺北商業大學、健行科技大學、淡江大學、逢甲大學、聖約翰科技大學、宏國德霖科技大學與東吳大學推廣教育部開課，並受邀至外交部、勞動部、水利署、外貿協會培訓中心、中華工商研究院、電信技術中心、中華民國管理科學學會與多家企業授課。</p>
+      </div>
+
+      <div class="cert-col" data-anim>
+        <h3>專業證照</h3>
+        <ul class="cert-list">
+          <li><span class="c-k">Adobe ACP</span><span class="c-v">Photoshop、Illustrator、InDesign、Premiere Pro、After Effects；跨科認證 Visual Design、Video Design</span></li>
+          <li><span class="c-k">Adobe × Pearson</span><span class="c-v">Creativity with AI</span></li>
+          <li><span class="c-k">生成式 AI</span><span class="c-v">CCS Generative AI Foundations</span></li>
+          <li><span class="c-k">Google Gemini</span><span class="c-v">Gemini Certified Educator、Gemini Certified Faculty</span></li>
+          <li><span class="c-k">TQC+</span><span class="c-v">Photoshop、Illustrator、InDesign、Premiere Pro</span></li>
+        </ul>
+        <a class="kit-link" href="https://mrpaistudio.com/#about" target="_blank" rel="noopener">前往官網取用講師資料包（簡介、形象照、證照清單）↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <div>課程大綱、講義與網頁教材皆可隨案提供</div>
+    <div>Page 14 · About</div>
+  </div>
+</section>
+
+<!-- =============== Page 15 · 服務項目與合作流程 =============== -->
+<section class="slide dark">
+  <div class="chrome">
+    <div>Services &amp; Process · 服務與流程</div>
+    <div>15 / 17</div>
+  </div>
+  <div class="frame">
+    <div class="slide-head">
+      <div class="kicker" data-anim>Services &amp; Process · 三項核心服務與四步合作</div>
+      <h2 class="h-xl" style="font-size:clamp(28px,4.4vw,68px)" data-anim>服務項目與合作流程</h2>
+    </div>
+
+    <div class="service-grid">
+      <div class="service-card" data-anim>
+        <div class="s-no">01</div>
+        <h3>企業內訓與機構課程</h3>
+        <p>依單位、部門與學員情境客製 AI 工具、自動化工作流、數位行銷、UI/UX、平面設計軟體（Adobe）與認證等課程，時數可裁切。承接企業內訓、大學推廣教育、勞動部與職訓專班、公部門研習。</p>
+      </div>
+      <div class="service-card" data-anim>
+        <div class="s-no">02</div>
+        <h3>課程設計與教材製作</h3>
+        <p>從課程大綱、講義、網頁教材到講師簡報，整套交付。</p>
+      </div>
+      <div class="service-card" data-anim>
+        <div class="s-no">03</div>
+        <h3>平面設計接案</h3>
+        <p>活動海報、課程檔期 DM、社群視覺與印刷品設計。持有 Adobe ACP 全系列認證，從版面規劃到印刷檔交付一手包辦。</p>
+      </div>
+    </div>
+
+    <div class="pipeline-section" data-anim>
+      <div class="pipeline-label">合作流程 · 4 Steps</div>
+      <div class="pipeline" data-cols="4">
+        <div class="step">
+          <div class="step-nb">01</div>
+          <div class="step-title">來信說明需求</div>
+          <div class="step-desc">單位、學員對象與人數、預計時數，以及希望達成的成效。</div>
+        </div>
+        <div class="step">
+          <div class="step-nb">02</div>
+          <div class="step-title">提出課程大綱</div>
+          <div class="step-desc">從現有課程重組出貼合的方案，附上時數配置。</div>
+        </div>
+        <div class="step">
+          <div class="step-nb">03</div>
+          <div class="step-title">確認時程與教材</div>
+          <div class="step-desc">確認日期與場地設備，課前提供講義或雲端資料。</div>
+        </div>
+        <div class="step">
+          <div class="step-nb">04</div>
+          <div class="step-title">授課與課後支援</div>
+          <div class="step-desc">實體或線上授課，課後提供參考資料，學員問題歡迎來信。</div>
         </div>
       </div>
     </div>
   </div>
   <div class="foot">
-    <div>截至 2026.05 · 細節待後續補完</div>
-    <div>Page 09 · Track Record</div>
+    <div>從需求拆解到課後複習 · 完整交付</div>
+    <div>Page 15 · Services &amp; Process</div>
   </div>
 </section>
 
-<!-- =============== Page 11 · 教學原則金句 =============== -->
+<!-- =============== Page 16 · 教學原則金句 =============== -->
 <section class="slide light" data-animate="quote">
   <div class="chrome">
     <div>The Principle · 教學設計原則</div>
-    <div>11 / 12</div>
+    <div>16 / 17</div>
   </div>
-  <div class="frame" style="display:grid; gap:5vh; align-content:center; min-height:80vh">
+  <div class="frame quote-frame">
     <div class="kicker" data-anim>The Principle</div>
     <blockquote style="font-family:var(--serif-zh); font-weight:700; font-size:clamp(36px,6.4vw,102px); line-height:1.18; letter-spacing:-.01em; max-width:min(78vw,900px)">
       <span data-anim="line" style="display:block">我們不賣標準品。</span>
@@ -802,23 +1111,25 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
     </div>
   </div>
   <div class="foot">
-    <div>Page 10 · 金句</div>
+    <div>Page 16 · 金句</div>
     <div>— · —</div>
   </div>
 </section>
 
-<!-- =============== Page 12 · CTA + 表單 =============== -->
+<!-- =============== Page 17 · CTA + 表單 =============== -->
 <section class="slide dark">
   <div class="chrome">
     <div>Next Step · Let's Talk</div>
-    <div>12 / 12</div>
+    <div>17 / 17</div>
   </div>
-  <div class="frame" style="padding-top:2vh">
-    <div class="kicker" data-anim>Next Step · 開始合作</div>
-    <h2 class="h-xl" style="font-size:clamp(32px,5.4vw,86px)" data-anim>Let's design a course that fits.</h2>
-    <p class="lead" style="margin-top:1.4vh; margin-bottom:2.4vh; max-width:min(720px,92vw)" data-anim>
-      告訴我們客群、時數與目標——以下表單填寫後直接寄到我們信箱。
-    </p>
+  <div class="frame">
+    <div class="slide-head" style="margin-bottom:1.6vh">
+      <div class="kicker" data-anim>Next Step · 開始合作</div>
+      <h2 class="h-xl" style="font-size:clamp(30px,4.8vw,78px)" data-anim>Let's design a course that fits.</h2>
+      <p class="lead" data-anim>
+        告訴我們客群、時數與目標——以下表單填寫後直接寄到我們信箱。
+      </p>
+    </div>
 
     <form id="contact-form" class="contact-form" action="https://formspree.io/f/mdabwvga" method="POST" data-anim>
       <label>
@@ -837,18 +1148,22 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
         <span class="req">想了解的方向</span>
         <select name="direction" required>
           <option value="">請選擇</option>
-          <option value="GenAI 通用">生成式 AI · 通用</option>
-          <option value="GenAI 應用程式設計">生成式 AI · 應用程式設計</option>
-          <option value="GenAI 商業圖像">生成式 AI · 商業圖像生成</option>
-          <option value="AI 認證">AI 認證輔導</option>
-          <option value="數位行銷">數位行銷 × 網站數據</option>
-          <option value="自動化">自動化工作流</option>
-          <option value="未確定 / 其他">尚未確定 / 其他</option>
+          <option value="生成式 AI · 通用">生成式 AI · 通用</option>
+          <option value="生成式 AI · 應用程式設計">生成式 AI · 應用程式設計</option>
+          <option value="生成式 AI · 商業圖像">生成式 AI · 商業圖像</option>
+          <option value="AI 認證輔導">AI 認證輔導</option>
+          <option value="數位行銷 × 網站數據">數位行銷 × 網站數據</option>
+          <option value="自動化工作流">自動化工作流</option>
+          <option value="UI/UX、網頁前端與平面設計軟體（含認證）">UI/UX、網頁前端與平面設計軟體（含認證）</option>
+          <option value="職涯發展">職涯發展</option>
+          <option value="課程設計與教材製作">課程設計與教材製作</option>
+          <option value="平面設計接案">平面設計接案</option>
+          <option value="尚未確定 / 其他">尚未確定 / 其他</option>
         </select>
       </label>
       <label class="full">
         <span class="req">簡述需求或時數規模</span>
-        <textarea name="message" required rows="3" placeholder="例：上班族 18h 系統性入門、學生 30h 認證輔導、企業 6h 工作坊⋯"></textarea>
+        <textarea name="message" required rows="3" placeholder="例：上班族 6h 案例工作坊、學生 30h 認證輔導、UI/UX 或平面設計軟體課程⋯"></textarea>
       </label>
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
       <input type="hidden" name="_subject" value="[Course Catalog] 機構合作洽詢">
@@ -858,14 +1173,19 @@ html.mobile-reader [data-anim="line"], html.mobile-reader [data-anim="left"], ht
       </div>
     </form>
 
-    <div class="meta-row" data-anim style="margin-top:2.4vh">
-      <span>或直接寄信</span><span>·</span>
-      <a href="mailto:sky8697@gmail.com?subject=課程合作洽談" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.1em">sky8697@gmail.com</a>
-      <span>·</span><span>弄一下工作室 · 2026</span>
+    <div class="meta-row" data-anim style="margin-top:2vh">
+      <span>Email</span>
+      <a href="mailto:sky8697@gmail.com?subject=%E3%80%90%E8%AA%B2%E7%A8%8B%EF%BC%8F%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2%E3%80%91">sky8697@gmail.com</a>
+      <span>·</span>
+      <span>LINE 官方帳號</span>
+      <a href="https://lin.ee/Va8OxZP" target="_blank" rel="noopener">lin.ee/Va8OxZP</a>
+      <span>·</span>
+      <span>官方網站</span>
+      <a href="https://mrpaistudio.com/" target="_blank" rel="noopener">mrpaistudio.com</a>
     </div>
   </div>
   <div class="foot">
-    <div>Thank you</div>
+    <div>弄一下工作室 Mr. Pai Studio · 白辰幃</div>
     <div>— Fin —</div>
   </div>
 </section>
@@ -1012,6 +1332,32 @@ function go(n){
   lock=true;setTimeout(()=>lock=false,700);
 }
 
+// 主題地圖卡片點擊 / 鍵盤跳轉
+function navigateToSlide(targetIdx){
+  if(!Number.isFinite(targetIdx) || targetIdx < 0 || targetIdx >= total) return;
+  if(window.__readerActive){
+    slides[targetIdx].scrollIntoView({behavior:'smooth', block:'start'});
+  } else {
+    lock=false;
+    go(targetIdx);
+  }
+}
+deck.addEventListener('click',e=>{
+  const trigger=e.target.closest('[data-go]');
+  if(!trigger) return;
+  const targetIdx=parseInt(trigger.dataset.go,10);
+  navigateToSlide(targetIdx);
+});
+deck.addEventListener('keydown',e=>{
+  const trigger=e.target.closest('[data-go]');
+  if(!trigger) return;
+  if(e.key==='Enter' || e.key===' '){
+    e.preventDefault();
+    const targetIdx=parseInt(trigger.dataset.go,10);
+    navigateToSlide(targetIdx);
+  }
+});
+
 let overviewOn=false;
 const ov=document.createElement('div');
 ov.id='overview';
@@ -1059,7 +1405,6 @@ function _isFormTarget(t){
 addEventListener('keydown',e=>{
   if(e.key==='Escape'){e.preventDefault();toggleOverview();return;}
   if(overviewOn)return;
-  // 表單欄位內 / IME 組字中 → 不攔事件、讓輸入法正常運作
   if(_isFormTarget(e.target)) return;
   if(e.isComposing || e.keyCode === 229) return;
   if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '||e.key==='ArrowDown'){
@@ -1074,7 +1419,6 @@ addEventListener('keydown',e=>{
 
 let wheelTO=null,wheelAcc=0;
 addEventListener('wheel',e=>{
-  // 表單區域內 / 可垂直捲動的元素 → 讓原生捲動，不翻頁
   if(_isFormTarget(e.target)) return;
   wheelAcc+=e.deltaY+e.deltaX;
   if(Math.abs(wheelAcc)>50){
@@ -1107,7 +1451,7 @@ go(Number.isFinite(_hashIdx)&&_hashIdx>0?Math.min(_hashIdx-1,total-1):0);
 addEventListener('hashchange',()=>{const n=parseInt(location.hash.replace('#',''),10);if(Number.isFinite(n)&&n>0)go(Math.min(n-1,total-1));});
 </script>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-<script>lucide.createIcons();</script>
+<script>if (window.lucide) lucide.createIcons();</script>
 
 <script>
 // 聯繫表單：fetch 提交到 Formspree，頁面內顯示送出狀態
@@ -1177,7 +1521,6 @@ if(motion){
       el.style.transform='';
     });
   }
-  // 把目標終態釘成 inline，避免 Motion v11 / WAAPI fill:none 結束後回退至 CSS 0
   function commitFinal(els,opacity){
     if(!els) return;
     (Array.isArray(els)?els:[els]).forEach(el=>{
@@ -1187,7 +1530,6 @@ if(motion){
   }
   function runAnim(els, kf, opts, finalOpacity){
     const a = animate(els, kf, opts);
-    // Motion v11: animate() 回傳的是 thenable(有 .then),沒有 .finished;結束後不持久化最終值,需手動 commit
     if(a && typeof a.then === 'function') a.then(()=>commitFinal(els, finalOpacity), ()=>{});
     return a;
   }
@@ -1232,11 +1574,11 @@ if(motion){
     }
 
     if(recipe === 'hero'){
-      runAnim(all, {opacity:[0,1], y:[14,0]}, {duration:.9, delay:stagger(.16, {start:.2}), easing:EASE});
+      runAnim(all, {opacity:[0,1], y:[14,0]}, {duration:.9, delay:stagger(.12, {start:.15}), easing:EASE});
       return;
     }
 
-    runAnim(all, {opacity:[0,1], y:[16,0]}, {duration:.75, delay:stagger(.1, {start:.15}), easing:EASE});
+    runAnim(all, {opacity:[0,1], y:[16,0]}, {duration:.7, delay:stagger(.08, {start:.12}), easing:EASE});
   }
 
   function pipeAdvance(){
@@ -1251,14 +1593,12 @@ if(motion){
 
   window.__playSlide = function(i){
     playSlide(i);
-    // 保險絲:若 RAF 不跑(headless / 背景分頁 / Motion 卡住),2.8s 後強制顯示該頁元素
     const slide = slides[i];
     if(!slide) return;
     if(slide._safetyT) clearTimeout(slide._safetyT);
     slide._safetyT = setTimeout(()=>{
       slide.querySelectorAll('[data-anim]').forEach(el=>{
         if(parseFloat(getComputedStyle(el).opacity) < .9){
-          // 取消仍在跑/卡住的 WAAPI 動畫 + 用 !important 蓋過 CSS 與 Motion 的設值
           if(el.getAnimations) el.getAnimations().forEach(a=>{try{a.cancel()}catch(_){}});
           const op = el.dataset.anim==='divider' ? '.25' : '1';
           el.style.setProperty('opacity', op, 'important');
@@ -1269,17 +1609,12 @@ if(motion){
   };
   window.__pipeAdvance = pipeAdvance;
 
-  // 模組載入完成時:對「目前 active slide」跑動畫(可能是 hash 跳轉到 #N 的 slide,
-  // 也可能是 idx=0)。這樣 hash 直接導到非首頁時也能觸發動畫 + 保險絲。
   window.__playSlide(typeof idx === 'number' ? idx : 0);
 }
 </script>
 
-
-
-
 <script>
-/* mobile-reader v6.3 catalog: 只在 landscape phone 觸發（portrait 走原生 RWD）*/
+/* mobile-reader v7.1 catalog */
 (function(){
   if (new URL(window.location.href).searchParams.get('deck') === '1') return;
   var mq = window.matchMedia('(max-width: 768px), (max-width: 1400px) and (max-height: 600px) and (orientation: landscape)');
@@ -1289,15 +1624,13 @@ if(motion){
   }
   apply();
   mq.addEventListener ? mq.addEventListener('change', apply) : mq.addListener(apply);
-  // v7.0 Codex 修：reader mode 下 guard touch swipe + 暫停 WebGL loop
   Object.defineProperty(window, '__readerActive', { get: function(){ return document.documentElement.classList.contains('mobile-reader'); } });
   ['touchstart','touchend','wheel'].forEach(function(ev){
     window.addEventListener(ev, function(e){ if(window.__readerActive) e.stopImmediatePropagation(); }, {capture:true, passive:true});
   });
-  // 暫停 WebGL requestAnimationFrame loop（避免 reader mode 浪費 GPU）
   if (window.__readerActive) {
     var origRAF = window.requestAnimationFrame;
-    window.requestAnimationFrame = function(cb){ if (!window.__readerActive) return origRAF(cb); /* skip in reader */ };
+    window.requestAnimationFrame = function(cb){ if (!window.__readerActive) return origRAF(cb); };
   }
 })();
 </script>
